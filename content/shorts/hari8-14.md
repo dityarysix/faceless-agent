@@ -10,7 +10,7 @@ Semua short Hari 8–14 memakai pipeline dan tampilan yang sama dengan Hari 4–
 - Format: 1080x1920 (9:16), 30 fps.
 - Warna: navy (11,18,32) dan amber (240,180,90). Latar gambar diburamkan lalu dicampur navy.
 - Header: "JEJAK MENUJU KAYA" di kiri atas, "Hari N dari 28" di kanan atas, label "ilustrasi" di bawahnya sepanjang video.
-- Subtitle: DejaVu Sans 44, putih di kotak gelap, maksimal 2 baris, mengikuti waktu kata, tanpa animasi.
+- Subtitle: DejaVu Sans 44, putih di kotak gelap, 2 baris (kadang 3 baris bila ada satu kata sisa yang digabung), mengikuti waktu kata, tanpa animasi.
 - Kredit: "Gambar: ..." di kiri bawah. Gambar AI dicatat "gambar AI (Creative Claw)". Kredit harus jujur dan sesuai gambar yang dipakai.
 - Gerak: zoom global pelan (1,00 ke 1,03) sepanjang video dan potong langsung antar gambar.
 - Penutup: logo tampil 3 detik terakhir.
