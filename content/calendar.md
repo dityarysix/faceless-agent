@@ -29,19 +29,19 @@ Kalender ini hanya untuk short (video vertikal pendek). Video panjang dicatat te
 - [ ] Hari 14 (Komunitas/rekap): Polling: bagian mana dari anggaranmu yang paling sulit dijaga? [Dijadwalkan] (video ID Bt0Xc41K2Eo, tayang Senin, 7 Desember 2026, 06.00 WIB)
 
 ## Minggu 3: Menjaga kebiasaan tetap berjalan
-- [ ] Hari 15 (Keuangan pribadi): Cara menabung otomatis setelah menerima gaji. [Belum dibuat]
-- [ ] Hari 16 (Psikologi uang): Jangan ukur kemajuan finansial dengan membandingkan diri. [Belum dibuat]
-- [ ] Hari 17 (Kisah kekayaan): Kebiasaan bawa bekal yang menghemat ongkos makan siang. [Belum dibuat]
-- [ ] Hari 18 (Keuangan pribadi): Anggaran bulanan yang realistis, termasuk pos untuk pengeluaran tak terduga. [Belum dibuat]
-- [ ] Hari 19 (Psikologi uang): Kenapa diskon bisa membuat kita membeli lebih banyak? [Belum dibuat]
-- [ ] Hari 20 (Kisah kekayaan): Tabungan yang habis karena menunggu hasil cepat. [Belum dibuat]
-- [ ] Hari 21 (Komunitas/rekap): Hasil tantangan Hari 7, dan satu pengeluaran yang ingin kamu kurangi minggu ini. [Belum dibuat]
+- [ ] Hari 15 (Keuangan pribadi): Cara menabung otomatis setelah menerima gaji. [Dijadwalkan] (video ID -2IKcNhQQHM, tayang Selasa, 8 Desember 2026, 06.00 WIB)
+- [ ] Hari 16 (Psikologi uang): Jangan ukur kemajuan finansial dengan membandingkan diri. [Dijadwalkan] (video ID xvkJHM5zVZE, tayang Rabu, 9 Desember 2026, 06.00 WIB)
+- [ ] Hari 17 (Kisah kekayaan): Kebiasaan bawa bekal yang menghemat ongkos makan siang. [Dijadwalkan] (video ID HoqfVrrXbCw, tayang Kamis, 10 Desember 2026, 06.00 WIB)
+- [ ] Hari 18 (Keuangan pribadi): Anggaran bulanan yang realistis, termasuk pos untuk pengeluaran tak terduga. [Dijadwalkan] (video ID wpN0ONDtFfk, tayang Jumat, 11 Desember 2026, 06.00 WIB)
+- [ ] Hari 19 (Psikologi uang): Kenapa diskon bisa membuat kita membeli lebih banyak? [Dijadwalkan] (video ID _5A1mSyLWaM, tayang Sabtu, 12 Desember 2026, 06.00 WIB)
+- [ ] Hari 20 (Kisah kekayaan): Tabungan yang habis karena menunggu hasil cepat. [Dijadwalkan] (video ID 7PIQR1KsUUw, tayang Minggu, 13 Desember 2026, 06.00 WIB)
+- [ ] Hari 21 (Komunitas/rekap): Hasil tantangan Hari 7, dan satu pengeluaran yang ingin kamu kurangi minggu ini. [Dijadwalkan] (video ID UnBqOEDC4nY, tayang Senin, 14 Desember 2026, 06.00 WIB)
 
 ## Minggu 4: Belajar dan mengambil langkah berikutnya
-- [ ] Hari 22 (Keuangan pribadi): Cara menetapkan tujuan keuangan yang jelas. [Belum dibuat]
-- [ ] Hari 23 (Psikologi uang): Mengenali pola pikir "nanti saja" saat ingin mulai menabung. [Belum dibuat]
-- [ ] Hari 24 (Kisah kekayaan): Keputusan konsisten selama bertahun-tahun, dengan satu contoh konkret. [Belum dibuat]
-- [ ] Hari 25 (Keuangan pribadi): Membuat rencana untuk melunasi utang secara teratur. [Belum dibuat]
-- [ ] Hari 26 (Psikologi uang): Merayakan kemajuan kecil tanpa mengganggu anggaran. [Belum dibuat]
-- [ ] Hari 27 (Kisah kekayaan): Pelajaran dari perjalanan finansial jangka panjang. [Belum dibuat]
-- [ ] Hari 28 (Komunitas/rekap): Rangkuman 28 hari dan ajakan memilih satu kebiasaan untuk diteruskan. [Belum dibuat]
+- [ ] Hari 22 (Keuangan pribadi): Cara menetapkan tujuan keuangan yang jelas. [Dijadwalkan] (video ID tkMlUMeDAWs, tayang Selasa, 15 Desember 2026, 06.00 WIB)
+- [ ] Hari 23 (Psikologi uang): Mengenali pola pikir "nanti saja" saat ingin mulai menabung. [Dijadwalkan] (video ID 2SkOyfhYxuc, tayang Rabu, 16 Desember 2026, 06.00 WIB)
+- [ ] Hari 24 (Kisah kekayaan): Keputusan konsisten selama bertahun-tahun, dengan satu contoh konkret. [Dijadwalkan] (video ID XXiVFMRpIHg, tayang Kamis, 17 Desember 2026, 06.00 WIB)
+- [ ] Hari 25 (Keuangan pribadi): Membuat rencana untuk melunasi utang secara teratur. [Dijadwalkan] (video ID I7M3Z_6PZ6w, tayang Jumat, 18 Desember 2026, 06.00 WIB)
+- [ ] Hari 26 (Psikologi uang): Merayakan kemajuan kecil tanpa mengganggu anggaran. [Dijadwalkan] (video ID PPfT6Rglr9g, tayang Sabtu, 19 Desember 2026, 06.00 WIB)
+- [ ] Hari 27 (Kisah kekayaan): Pelajaran dari perjalanan finansial jangka panjang. [Dijadwalkan] (video ID 1QGNJajZwZ4, tayang Minggu, 20 Desember 2026, 06.00 WIB)
+- [ ] Hari 28 (Komunitas/rekap): Rangkuman 28 hari dan ajakan memilih satu kebiasaan untuk diteruskan. [Dijadwalkan] (video ID DbA7Kqdttz4, tayang Senin, 21 Desember 2026, 06.00 WIB)
