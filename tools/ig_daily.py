@@ -3,7 +3,7 @@
 # dan yang waktunya jatuh dalam jendela saat ini. Yang dilakukan sebenarnya dikerjakan tools/post_reel.py.
 # Pemakaian: python3 tools/ig_daily.py SCHEDULE.json --mode primary|backup [--dry-run [--now ISO8601Z]]
 #   primary: berjalan 20 menit sebelum publishAt; entri dengan publishAt dalam 0-30 menit ke depan -> post_reel --publish-at T --not-after T+20m
-#   backup : berjalan ~30 menit setelah publishAt; entri dengan publishAt 10-95 menit lalu -> post_reel --not-after T+90m (langsung memposting bila belum ada)
+#   backup : berjalan ~30 menit setelah publishAt; entri dengan publishAt 25-95 menit lalu -> post_reel --not-after T+90m (langsung memposting bila belum ada)
 # Pengaman: daftar putih dengan sha256 caption, nomor hari, dan publishAt harus cocok dengan berkas meta; --now hanya untuk --dry-run;
 # post_reel sendiri menolak memposting dobel (--skip-if-posted) dan menolak bila terlambat.
 import argparse, datetime, hashlib, json, os, subprocess, sys
@@ -36,7 +36,7 @@ def main():
         if a.mode == "primary":
             hit = 0 <= mins <= 30
         else:
-            hit = -95 <= mins <= -10
+            hit = -95 <= mins <= -25
         if not hit:
             continue
         picked += 1
