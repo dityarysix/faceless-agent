@@ -16,17 +16,17 @@ Kalender ini hanya untuk short (video vertikal pendek). Video panjang dicatat te
 - [ ] Hari 3 (Kisah kekayaan): Kisah yang dimulai dari Rp10.000 sehari yang dicatat dan ditabung. [Disetujui untuk posting] (dijadwalkan di YouTube)
 - [ ] Hari 4 (Keuangan pribadi): Cara sederhana mencatat pengeluaran harian, dengan contoh kopi, ongkir, dan langganan streaming. [Dijadwalkan] (video ID BxOg765MVto, tayang Jumat, 27 November 2026, 06.00 WIB)
 - [ ] Hari 5 (Psikologi uang): Bedakan kebutuhan, keinginan, dan belanja impulsif. [Dijadwalkan] (video ID KGR1-bMB27k, tayang Sabtu, 28 November 2026, 06.00 WIB)
-- [ ] Hari 6 (Kisah kekayaan): Karyawan yang menabung dari uang lembur, bukan dari gaji besar. [Belum dibuat]
-- [ ] Hari 7 (Komunitas/rekap): Tantangan 7 hari: catat semua pengeluaranmu, laporkan di komentar yang disematkan. [Belum dibuat]
+- [ ] Hari 6 (Kisah kekayaan): Karyawan yang menabung dari uang lembur, bukan dari gaji besar. [Dijadwalkan] (video ID eyQoHiXEdSs, dijadwalkan di YouTube Studio)
+- [ ] Hari 7 (Komunitas/rekap): Tantangan 7 hari: catat semua pengeluaranmu, laporkan di komentar yang disematkan. [Dijadwalkan] (video ID wX2MZhFKra4, dijadwalkan di YouTube Studio)
 
 ## Minggu 2: Membuat keputusan lebih sadar
-- [ ] Hari 8 (Keuangan pribadi): Dana darurat: mulai dari berapa? [Belum dibuat]
-- [ ] Hari 9 (Psikologi uang): Pengaruh lingkungan terhadap kebiasaan belanja. [Belum dibuat]
-- [ ] Hari 10 (Kisah kekayaan): Dua orang dengan gaji sama, hasil keuangan yang berbeda. [Belum dibuat]
-- [ ] Hari 11 (Keuangan pribadi): Paylater dan kartu kredit: kapan masih aman, kapan jadi jebakan. [Belum dibuat]
-- [ ] Hari 12 (Psikologi uang): Dari jeda 10 menit ke aturan 24 jam untuk barang yang tidak direncanakan. [Belum dibuat]
-- [ ] Hari 13 (Kisah kekayaan): Pelajaran dari kegagalan finansial dan cara bangkit. [Belum dibuat]
-- [ ] Hari 14 (Komunitas/rekap): Polling: bagian mana dari anggaranmu yang paling sulit dijaga? [Belum dibuat]
+- [ ] Hari 8 (Keuangan pribadi): Dana darurat: mulai dari berapa? [Dijadwalkan] (video ID t0FxiOmlV_Y, tayang Selasa, 1 Desember 2026, 06.00 WIB)
+- [ ] Hari 9 (Psikologi uang): Pengaruh lingkungan terhadap kebiasaan belanja. [Dijadwalkan] (video ID UZy77GN4Aqo, tayang Rabu, 2 Desember 2026, 06.00 WIB)
+- [ ] Hari 10 (Kisah kekayaan): Dua orang dengan gaji sama, hasil keuangan yang berbeda. [Dijadwalkan] (video ID vMfM-WtM6uM, tayang Kamis, 3 Desember 2026, 06.00 WIB)
+- [ ] Hari 11 (Keuangan pribadi): Paylater dan kartu kredit: kapan masih aman, kapan jadi jebakan. [Dijadwalkan] (video ID 5pTHZN6lzBY, tayang Jumat, 4 Desember 2026, 06.00 WIB)
+- [ ] Hari 12 (Psikologi uang): Dari jeda 10 menit ke aturan 24 jam untuk barang yang tidak direncanakan. [Dijadwalkan] (video ID Zsh_1_sR2dQ, tayang Sabtu, 5 Desember 2026, 06.00 WIB)
+- [ ] Hari 13 (Kisah kekayaan): Pelajaran dari kegagalan finansial dan cara bangkit. [Dijadwalkan] (video ID UHNLYK5RAAk, tayang Minggu, 6 Desember 2026, 06.00 WIB)
+- [ ] Hari 14 (Komunitas/rekap): Polling: bagian mana dari anggaranmu yang paling sulit dijaga? [Dijadwalkan] (video ID Bt0Xc41K2Eo, tayang Senin, 7 Desember 2026, 06.00 WIB)
 
 ## Minggu 3: Menjaga kebiasaan tetap berjalan
 - [ ] Hari 15 (Keuangan pribadi): Cara menabung otomatis setelah menerima gaji. [Belum dibuat]
