@@ -2,7 +2,7 @@
 # Posting Reels ke Instagram lewat Graph API (Instagram API with Unified Login, host graph.facebook.com).
 # Auth: bila variabel IG_ACCESS_TOKEN diset, dikirim sebagai "Authorization: Bearer"; bila tidak, skrip mengandalkan
 # proksi jaringan yang menyuntikkan kredensial (nilai token tidak pernah dicetak atau ditulis ke berkas).
-# Pemakaian: python3 tools/post_reel.py META.json [--dry-run] [--publish-at ISO8601Z] [--skip-if-posted] [--container-only]
+# Pemakaian: python3 tools/post_reel.py META.json [--dry-run] [--publish-at ISO8601Z] [--skip-if-posted] [--not-after ISO8601Z] [--container-only]
 # META.json: {"ig_user_id": "...", "video_url": "https://... (publik)", "caption": "...", "share_to_feed": true, "is_ai_generated": true}
 # Alur: buat container REELS -> tunggu status FINISHED -> (opsional) tunggu --publish-at -> media_publish.
 import argparse, datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
@@ -50,6 +50,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="tampilkan rencana tanpa membuat container atau memposting")
     ap.add_argument("--publish-at", help="waktu publikasi ISO 8601 UTC, mis. 2026-12-07T23:00:00Z (maksimal 2 jam ke depan)")
     ap.add_argument("--skip-if-posted", action="store_true", help="lewati jika caption yang sama sudah ada di 10 media terbaru")
+    ap.add_argument("--not-after", help="jangan memposting setelah waktu ini (ISO 8601 UTC, mis. 2026-12-08T01:00:00Z)")
     ap.add_argument("--container-only", action="store_true", help="buat container dan tunggu FINISHED, lalu berhenti tanpa memposting (uji format video)")
     a = ap.parse_args()
     with open(a.meta, encoding="utf-8") as f:
@@ -67,6 +68,18 @@ def main():
     if a.dry_run:
         print(json.dumps({"akun": ig, "api": API, "publish_at": a.publish_at, "container": {k: (v if k != "caption" else v[:80] + "...") for k, v in body.items()}}, ensure_ascii=False, indent=1))
         return
+    na = None
+    if a.not_after:
+        na = datetime.datetime.strptime(a.not_after, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+
+    def too_late():
+        now = datetime.datetime.now(datetime.timezone.utc)
+        if pub and now > pub + datetime.timedelta(minutes=15):
+            return "terlambat lebih dari 15 menit dari --publish-at"
+        if na and now > na:
+            return "melewati --not-after"
+        return None
+
     if a.skip_if_posted:
         m = already_posted(ig, caption)
         if m:
@@ -76,6 +89,8 @@ def main():
         sys.exit("--publish-at lebih dari 2 jam ke depan: container kedaluwarsa dalam 24 jam, jalankan lebih dekat ke waktunya")
     if pub and datetime.datetime.now(datetime.timezone.utc) > pub + datetime.timedelta(minutes=10):
         sys.exit("Terlambat lebih dari 10 menit dari --publish-at; diserahkan ke tugas cadangan (tanpa --publish-at)")
+    if too_late():
+        sys.exit(f"Tidak memposting: {too_late()}")
     if meta.get("video_bytes"):
         try:
             with urllib.request.urlopen(urllib.request.Request(video_url, method="HEAD"), timeout=30) as r:
@@ -115,14 +130,16 @@ def main():
             if left <= 0:
                 break
             time.sleep(min(left, 20))
-    if pub and datetime.datetime.now(datetime.timezone.utc) > pub + datetime.timedelta(minutes=15):
-        sys.exit("Terlambat lebih dari 15 menit dari --publish-at; tidak memposting, diserahkan ke tugas cadangan")
+    if too_late():
+        sys.exit(f"Tidak memposting: {too_late()}; diserahkan ke tugas cadangan")
     m = already_posted(ig, caption)
     if m:
         print(f"Sudah diposting oleh proses lain, tidak diposting ulang: {m.get('permalink')} ({m.get('timestamp')})")
         return
     media_id = None
     for attempt in range(1, 4):
+        if too_late():
+            sys.exit(f"Tidak memposting (percobaan {attempt}): {too_late()}")
         try:
             media_id = call("POST", f"{ig}/media_publish", body={"creation_id": cid})["id"]
             break
