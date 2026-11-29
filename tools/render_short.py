@@ -1,4 +1,4 @@
-# render_short.py: short vertikal 1080x1920 untuk hari 4–14.
+# render_short.py: short vertikal 1080x1920 untuk hari 4–15.
 # Pemakaian: python3 render_short.py HARI OUT.mp4
 # Variabel lingkungan: SHORT_ROOT (folder sesi, berisi scratchpad/assets dan scratchpad/voice_shorts), SHORT_LOGO (berkas logo).
 import os, re, subprocess, sys, json
@@ -32,6 +32,7 @@ SHORT = {
     12: ("Dari jeda 10 menit ke aturan 24 jam", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
     13: ("Jatuh bangun soal uang", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
     14: ("Polling: bagian anggaran paling sulit dijaga", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    15: ("Cara menabung otomatis setelah gajian", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
 }
 
 # latar per beat: (indeks kalimat awal, file gambar di scratchpad/assets/)
@@ -45,6 +46,7 @@ BEATS = {
     12: [(0, "gen12_a1.jpg"), (4, "f12_1.jpg"), (7, "gen12_a2.jpg"), (9, "f12_2.jpg"), (13, "gen12_a3.jpg")],
     13: [(0, "gen13_a1.jpg"), (3, "f13_1.jpg"), (6, "gen13_a2.jpg"), (9, "f13_2.jpg"), (12, "gen13_a3.jpg")],
     14: [(0, "gen14_a1.jpg"), (3, "f14_1.jpg"), (5, "gen14_a2.jpg"), (7, "f14_2.jpg"), (10, "gen14_a3.jpg")],
+    15: [(0, "gen15_a1.jpg"), (3, "f15_1.jpg"), (5, "gen15_a2.jpg"), (7, "f15_2.jpg"), (9, "gen15_a3.jpg"), (12, "f15_1.jpg")],
 }
 
 def dur(path):
