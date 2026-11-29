@@ -1,4 +1,4 @@
-# render_short.py: short vertikal 1080x1920 untuk hari 4–15.
+# render_short.py: short vertikal 1080x1920 untuk hari 4–28.
 # Pemakaian: python3 render_short.py HARI OUT.mp4
 # Variabel lingkungan: SHORT_ROOT (folder sesi, berisi scratchpad/assets dan scratchpad/voice_shorts), SHORT_LOGO (berkas logo).
 import os, re, subprocess, sys, json
@@ -33,6 +33,19 @@ SHORT = {
     13: ("Jatuh bangun soal uang", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
     14: ("Polling: bagian anggaran paling sulit dijaga", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
     15: ("Cara menabung otomatis setelah gajian", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    16: ("Berhenti membandingkan diri dengan orang lain", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    17: ("Bawa bekal, hemat ongkos makan siang", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    18: ("Anggaran realistis dengan pos tak terduga", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    19: ("Kenapa diskon bikin kita belanja lebih banyak", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    20: ("Tabungan habis karena tergiur untung cepat", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    21: ("Rekap tiga pekan: apa yang ingin kamu kurangi?", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    22: ("Cara menetapkan tujuan keuangan yang jelas", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    23: ("Menabung: jangan tunggu nanti", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    24: ("Konsisten bertahun-tahun, hasilnya terasa", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    25: ("Rencana melunasi utang secara teratur", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    26: ("Rayakan kemajuan kecil tanpa boros", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    27: ("Perjalanan panjang soal uang", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    28: ("28 hari: pilih satu kebiasaan", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
 }
 
 # latar per beat: (indeks kalimat awal, file gambar di scratchpad/assets/)
@@ -47,6 +60,19 @@ BEATS = {
     13: [(0, "gen13_a1.jpg"), (3, "f13_1.jpg"), (6, "gen13_a2.jpg"), (9, "f13_2.jpg"), (12, "gen13_a3.jpg")],
     14: [(0, "gen14_a1.jpg"), (3, "f14_1.jpg"), (5, "gen14_a2.jpg"), (7, "f14_2.jpg"), (10, "gen14_a3.jpg")],
     15: [(0, "gen15_a1.jpg"), (3, "f15_1.jpg"), (5, "gen15_a2.jpg"), (7, "f15_2.jpg"), (9, "gen15_a3.jpg"), (12, "f15_1.jpg")],
+    16: [(0, "gen16_a1.jpg"), (3, "f16_1.jpg"), (6, "gen16_a2.jpg"), (8, "f16_2.jpg"), (10, "gen16_a3.jpg")],
+    17: [(0, "gen17_a1.jpg"), (3, "f17_1.jpg"), (6, "gen17_a2.jpg"), (8, "f17_2.jpg"), (10, "gen17_a3.jpg")],
+    18: [(0, "gen18_a1.jpg"), (2, "f18_1.jpg"), (4, "gen18_a2.jpg"), (7, "f18_2.jpg"), (10, "gen18_a3.jpg")],
+    19: [(0, "gen19_a1.jpg"), (3, "f19_1.jpg"), (5, "gen19_a2.jpg"), (9, "f19_2.jpg"), (12, "gen19_a3.jpg")],
+    20: [(0, "gen20_a1.jpg"), (3, "f20_1.jpg"), (5, "gen20_a2.jpg"), (8, "f20_2.jpg"), (10, "gen20_a3.jpg")],
+    21: [(0, "gen21_a1.jpg"), (3, "f21_1.jpg"), (5, "gen21_a2.jpg"), (6, "f21_2.jpg"), (9, "gen21_a3.jpg")],
+    22: [(0, "gen22_a1.jpg"), (2, "f22_1.jpg"), (4, "gen22_a2.jpg"), (6, "f22_2.jpg"), (8, "gen22_a3.jpg")],
+    23: [(0, "gen23_a1.jpg"), (3, "f23_1.jpg"), (6, "gen23_a2.jpg"), (9, "f23_2.jpg"), (11, "gen23_a3.jpg")],
+    24: [(0, "gen24_a1.jpg"), (3, "f24_1.jpg"), (5, "gen24_a2.jpg"), (7, "f24_2.jpg"), (9, "gen24_a3.jpg")],
+    25: [(0, "gen25_a1.jpg"), (3, "f25_1.jpg"), (5, "gen25_a2.jpg"), (7, "f25_2.jpg"), (10, "gen25_a3.jpg")],
+    26: [(0, "gen26_a1.jpg"), (3, "f26_1.jpg"), (5, "gen26_a2.jpg"), (7, "f26_2.jpg"), (10, "gen26_a3.jpg")],
+    27: [(0, "gen27_a1.jpg"), (3, "f27_1.jpg"), (5, "gen27_a2.jpg"), (7, "f27_2.jpg"), (8, "gen27_a3.jpg")],
+    28: [(0, "gen28_a1.jpg"), (2, "f28_1.jpg"), (4, "gen28_a2.jpg"), (5, "f28_2.jpg"), (8, "gen28_a3.jpg")],
 }
 
 def dur(path):
