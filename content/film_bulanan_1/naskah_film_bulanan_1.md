@@ -61,6 +61,44 @@ Pagi itu Roni datang lebih awal. Lampu gudang belum menyala. Ia membuka buku bes
 
 Rudi membungkus kursi satu per satu dengan kertas koran bekas. Setiap kursi punya nomor dan nama pembeli. Tangannya bergerak cepat karena sudah terbiasa, tetapi pikirannya di tempat lain: apakah pesanan berikutnya akan sama besar seperti tahun lalu.
 
+**Adegan Rudi, pesanan dan mesin**
+*Label di layar: "ilustrasi, tokoh fiktif".*
+
+Bagi Rudi, angka rupiah tampak jauh dari meja kerjanya. Yang ia lihat adalah jadwal pengiriman, nomor kursi, dan kapan perpanjangan pinjaman berikutnya jatuh tempo. Setiap bulan ia menghitung ulang proyeksi pembayaran dari Eropa, dan hasilnya hampir sama dengan bulan sebelumnya.
+
+Pabriknya kini berjalan dengan mesin pemotong yang dibeli dengan pinjaman itu. Para pekerja sudah hafal ritmenya. Pesanan tetap datang, tetapi Rudi mulai memikirkan bulan-bulan berikutnya.
+
+**Adegan Rudi, ruang tunggu bank**
+*Label di layar: "ilustrasi, tokoh fiktif".*
+
+Pada suatu pagi, Rudi duduk di ruang tunggu bank bersama beberapa nasabah lain. Ada yang membawa map tebal, ada yang hanya membawa map tipis. Petugas memanggil nama mereka satu per satu dan membacakan kondisi perpanjangan. Rudi mencatat kondisi itu di buku catatannya. Ia tidak bertanya, karena ia merasa hubungannya dengan bank sudah cukup baik untuk tidak perlu bertanya.
+
+**Adegan Roni, pasar bahan baku**
+*Label di layar: "ilustrasi, tokoh fiktif".*
+
+Roni punya pandangan berbeda. Bagi dia, uang adalah rupiah yang masuk setiap minggu dari warung dan toko kelontong. Ia tidak perlu tahu kurs dolar untuk menjual sabun. Yang ia perlukan adalah harga minyak nabati tetap masuk akal dan distributor tetap membayar tepat waktu. Pada sebagian tahun, keduanya terjadi. Pada sebagian lain, harga bahan baku naik lebih cepat dari harga jual.
+
+Di pasar bahan baku, pemasok Roni mulai mengirim surat penyesuaian harga setiap dua minggu. Roni menyimpan semua surat itu dalam satu map biru. Ia belum menganggapnya sebagai tanda bahaya, tetapi ia mulai menyusun surat-surat itu menurut tanggal.
+
+**Adegan Roni, anggaran tahun depan**
+*Label di layar: "ilustrasi, tokoh fiktif".*
+
+Suatu malam, Roni menghitung ulang anggaran tahun depan sambil duduk di kantor kecil di belakang gudang. Ia menulis tiga skenario: harga bahan stabil, harga naik sedikit, dan harga naik banyak. Di skenario ketiga, ia harus mengurangi produksi atau memberhentikan sebagian karyawan. Ia menutup buku besarnya dan berjanji akan membahas itu dengan keluarganya di akhir pekan.
+
+**Adegan Rudi, pulang malam**
+*Label di layar: "ilustrasi, tokoh fiktif".*
+
+Di malam lain, Rudi pulang lebih larut dari biasanya. Keluarganya sudah tidur, dan lampu dapur masih menyala. Di meja ada buku catatan yang terbuka, dengan angka-angka yang sama seperti bulan lalu. Rudi membaca satu baris, lalu menutupnya. Ia pikir besok masih ada waktu untuk memeriksanya lagi.
+
+Ia menulis satu baris baru di halaman kosong, lalu menghitung sekali lagi tanpa alat bantu. Hasilnya sama. Ia menutup buku itu dan mematikan lampu dapur, tetapi tidak langsung tidur. Di kamar, ia masih mendengar suara kipas angin dari ruang tamu.
+
+**Adegan Roni, jalan pulang dan rumah**
+*Label di layar: "ilustrasi, tokoh fiktif".*
+
+Roni menutup kantor pukul tujuh, seperti biasa. Di luar, pedagang warung sedang menghitung uang kembalian, dan jalan pulang terasa sama seperti minggu-minggu sebelumnya. Belum ada yang berubah.
+
+Di rumah, adiknya menelepon. Ia bertanya apakah pesanan untuk distributor tetap dikirim minggu ini. Roni menjawab bahwa pengiriman tetap jalan, tetapi ia belum tahu berapa harga bahan bulan depan. Selisih harga itu tidak ia sebut. Ia pikir itu bisa menunggu sampai akhir bulan.
+
 **Visual dan jeda**
 - Teks kecil di layar saat penjelasan umum: "Penjelasan umum, bukan klaim peristiwa." (tidak dibacakan)
 - Peta waktu 1979 sampai 1997, tanpa foto arsip.
@@ -202,7 +240,6 @@ Pada September 1998, inflasi tahunan mencapai puncaknya di angka 82,4 persen. Ha
 
 Menurut catatan Bank Indonesia, ekonomi Indonesia turun 13,7 persen pada 1998.
 
-
 Pada kredit usaha kecil, pangsa kredit macet naik dari 3,9 persen menjadi 9,4 persen antara akhir tahun buku 1997/98 dan 1998/99.
 
 **Adegan Rudi, Juni 1998**
@@ -274,7 +311,6 @@ Jumlah usaha mikro, kecil, dan menengah turun dari 39,8 juta unit pada 1997 menj
 *Label di layar: "ilustrasi, tokoh fiktif".*
 
 Roni menunggu telepon dari bank sepanjang sore. Telepon itu tidak pernah datang. Ketika akhirnya Roni pergi ke kantor cabang, petugas di sana hanya meminta maaf dan menyarankan Roni menghubungi kantor pusat. Roni pulang dengan langkah pelan dan membawa berkas yang sudah ia siapkan sejak pagi.
-
 
 **Visual dan jeda**
 - Teks kecil di layar saat penjelasan umum: "Penjelasan umum, bukan klaim peristiwa." (tidak dibacakan)
@@ -390,7 +426,6 @@ Seorang perempuan penjual sayur di pasar menanyakan kabar usaha Rudi, karena mer
 
 Rudi membaca dokumen perjanjian sewa dengan teliti. Ada pasal yang menyebut jaminan dan tenggat. Rudi bertanya kepada petugas apa yang terjadi jika tenggat terlewat. Petugas itu menjawab bahwa akan ada pemberitahuan lebih dulu. Rudi menandatangani, tetapi menyimpan salinan di laci sebagai pegangan.
 
-
 **Visual dan jeda**
 - Teks kecil di layar saat penjelasan umum: "Penjelasan umum, bukan klaim peristiwa." (tidak dibacakan)
 - Diagram aliran dana BLBI: bank, Bank Indonesia, pemerintah, dan tagihan. Tanpa wajah atau nama.
@@ -477,8 +512,6 @@ Seorang pemilik warung baru di pinggir kota datang mencari sabun untuk dijual. R
 *Label di layar: "ilustrasi, tokoh fiktif".*
 
 Di pasar, Rudi bertemu mantan karyawannya. Mereka bercakap sebentar tentang kabar keluarga. Mantan karyawan itu sudah bekerja di tempat lain dan tampak baik-baik saja. Rudi merasa lega, meski tidak bisa menjelaskan kenapa.
-
-
 
 Menurut BPK, per 30 Juni 2025 terdapat 25.306 debitur eks-BLBI yang belum melunasi kewajiban, dengan nilai Rp211,02 triliun. Angka ini dikutip beberapa media dari Ikhtisar Hasil Pemeriksaan Semester (IHPS) II-2025.
 
