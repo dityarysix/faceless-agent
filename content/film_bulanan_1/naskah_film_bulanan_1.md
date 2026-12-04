@@ -338,6 +338,10 @@ Roni menunggu telepon dari bank sepanjang sore. Telepon itu tidak pernah datang.
 
 BLBI adalah bantuan likuiditas darurat dari Bank Indonesia.
 
+Hadi, dalam Jurnal Hukum Ius Publicum tahun 2023, mencatat mekanisme berikut. Dalam rapat direksi Bank Indonesia pada 15 Agustus 1997, bank diberi dispensasi untuk tetap ikut kliring meskipun giro mereka bersaldo debet. Saldo debet itu kemudian dikonversi lewat fasilitas diskonto. Jaminannya tidak dieksekusi, dan sanksinya hanya pembatalan warkat. Hadi menilai mekanisme ini sebagai penyimpangan.
+
+Setelah enam belas bank dicabut izinnya, terjadi penarikan dana besar-besaran. Sejumlah bank tercatat bersaldo negatif pada giro mereka di Bank Indonesia.
+
 Nilai BLBI sekitar Rp148,8 triliun pada akhir Mei 1998, dan sekitar Rp153,5 triliun pada Desember 1998.
 
 Pada Maret 1998, total utang luar negeri Indonesia sebesar 138 miliar dolar AS, menurut Bank Dunia.
@@ -346,7 +350,9 @@ Sesuai kesepakatan Frankfurt pada 4 Juni 1998, pemerintah membayar tunggakan uta
 
 Pada akhir Juli 1998, BLBI mencapai Rp177,1 triliun, lalu turun menjadi sekitar Rp153,5 triliun pada Desember 1998. Audit Badan Pemeriksa Keuangan (BPK) tahun 2000 mencatat potensi kerugian negara sekitar Rp138 triliun.
 
-Dalam penyelesaiannya, sebagian penerima BLBI memperoleh klausul yang disebut *Release and Discharge*, atau R&D. Klausul ini menyatakan bahwa tagihan dinyatakan lunas dan jaminan BLBI dilepas. R&D diterbitkan setelah kewajiban bank kepada pemerintah dilunasi.
+Sebagian BLBI diselesaikan lewat tiga jalur, masing-masing Rp54,6 triliun, Rp53,6 triliun, dan Rp3,3 triliun, dengan total Rp111,5 triliun. Dalam sumber ini, kata diselesaikan berarti diselesaikan secara hukum dan administratif, bukan berarti dana itu kembali.
+
+Dalam penyelesaiannya, sebagian penerima BLBI memperoleh klausul yang disebut *Release and Discharge*, atau R&D. Klausul ini menyatakan bahwa tagihan dinyatakan lunas dan jaminan BLBI dilepas. R&D diterbitkan setelah kewajiban bank kepada pemerintah dinyatakan selesai menurut perjanjian penyelesaiannya.
 
 Kekuatan hukum klausul ini diperdebatkan, dan film ini tidak mengambil sikap atas perdebatan itu.
 
@@ -431,6 +437,7 @@ Rudi membaca dokumen perjanjian sewa dengan teliti. Ada pasal yang menyebut jami
 - Diagram aliran dana BLBI: bank, Bank Indonesia, pemerintah, dan tagihan. Tanpa wajah atau nama.
 - Kartu Rp148,8 triliun (Mei 1998), Rp177,1 triliun (Juli 1998), Rp153,5 triliun (Desember 1998), dan Rp138 triliun, dengan label sumber dan tanggal.
 - Kartu tokoh Rudi dan Roni, masing-masing dengan label "ilustrasi, tokoh fiktif".
+- Kartu Rp54,6 / Rp53,6 / Rp3,3 triliun, total Rp111,5 triliun, dengan teks "Diselesaikan secara hukum dan administratif, bukan dana yang kembali." Sumber: Hadi (2023), hlm. 178–180. Angka Rp144,5 triliun dan 77,2% tidak dipakai.
 - Jeda di 41:06.
 
 **Sumber di layar**
@@ -440,8 +447,10 @@ Rudi membaca dokumen perjanjian sewa dengan teliti. Ada pasal yang menyebut jami
 - BLBI Rp177,1 triliun dan kesepakatan Frankfurt: Bank Indonesia Laporan Tahunan 1998/99.
 - Klausul R&D: Lex Renaissance, Universitas Islam Indonesia (UII); Jurnal Ius Publicum 2023.
 - Definisi BLBI (jika dipakai di babak ini): IDN Times; e-journal Universitas Atma Jaya Yogyakarta; Nurhayani (media.neliti.com).
+- Mekanisme dispensasi kliring dan penyelesaian BLBI: Hadi, Jurnal Hukum Ius Publicum Vol. 4 No. 2 (2023), hlm. 167, 170–172, 178–180. Label "Penilaian penulis sumber (Hadi, 2023)" tampil hanya saat kalimat terakhir paragraf itu dibacakan.
+- Bank bersaldo negatif di BI: ISEI (2025), Kelampauan, Kekinian dan Hari Depan, hlm. 127; Hadi (2023), hlm. 167.
 
-**ID ledger:** F-7, F-8, K-2, R2, R-1.
+**ID ledger:** F-7, F-8, K-2, R2, R-1, B-2, B-14, B-6.
 
 ## Babak 5: Pembenahan dan Tagihan (41:06–52:01)
 
