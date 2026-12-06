@@ -45,3 +45,43 @@ Kalender ini hanya untuk short (video vertikal pendek). Video panjang dicatat te
 - [ ] Hari 26 (Psikologi uang): Merayakan kemajuan kecil tanpa mengganggu anggaran. [Dijadwalkan] (video ID PPfT6Rglr9g, tayang Sabtu, 19 Desember 2026, 06.00 WIB)
 - [ ] Hari 27 (Kisah kekayaan): Pelajaran dari perjalanan finansial jangka panjang. [Dijadwalkan] (video ID 1QGNJajZwZ4, tayang Minggu, 20 Desember 2026, 06.00 WIB)
 - [ ] Hari 28 (Komunitas/rekap): Rangkuman 28 hari dan ajakan memilih satu kebiasaan untuk diteruskan. [Dijadwalkan] (video ID DbA7Kqdttz4, tayang Senin, 21 Desember 2026, 06.00 WIB)
+
+## Siklus 2 (Hari 29–56, tayang 22 Desember 2026 – 18 Januari 2027)
+
+Hari 29–56 melanjutkan penomoran Hari 1–28; label di video: "Hari N dari 56". Pola harian sama (Keuangan pribadi, Psikologi uang, Kisah kekayaan, Komunitas/rekap setiap Senin). Topik pajak dan asuransi hanya edukasi umum, tanpa produk atau janji hasil. Status Minggu 6–8 masih usulan sampai naskahnya dibuat.
+
+### Minggu 5: Akhir tahun tanpa jebol
+- [ ] Hari 29 (Keuangan pribadi): Anggaran liburan akhir tahun: tetapkan batas sebelum jalan dan belanja. [Dijadwalkan] (video ID sfB8YNBIZno, tayang Selasa, 22 Desember 2026, 06.00 WIB)
+- [ ] Hari 30 (Psikologi uang): Kenapa "sekalian, mumpung" bikin boros saat liburan. [Dijadwalkan] (video ID fLURmom03WM, tayang Rabu, 23 Desember 2026, 06.00 WIB)
+- [ ] Hari 31 (Kisah kekayaan): Keluarga yang memisahkan dana liburan dari dana darurat (fiktif). [Dijadwalkan] (video ID pVQmyeOEosA, tayang Kamis, 24 Desember 2026, 06.00 WIB)
+- [ ] Hari 32 (Keuangan pribadi): Bonus atau uang tambahan akhir tahun: bagi tiga pos sebelum terpakai. [Dijadwalkan] (video ID RGjXYlrjMfo, tayang Jumat, 25 Desember 2026, 06.00 WIB)
+- [ ] Hari 33 (Psikologi uang): Tekanan kumpul-kumpul dan hadiah: cara berkata tidak dengan sopan. [Dijadwalkan] (video ID cf0Jxi4fOiw, tayang Sabtu, 26 Desember 2026, 06.00 WIB)
+- [ ] Hari 34 (Kisah kekayaan): Menutup tahun dengan catatan, bukan penyesalan (fiktif). [Dijadwalkan] (video ID VTqaaMoYGWQ, tayang Minggu, 27 Desember 2026, 06.00 WIB)
+- [ ] Hari 35 (Komunitas/rekap): Polling: pengeluaran liburan mana yang paling sulit ditahan? [Dijadwalkan] (video ID d_Nmel8zC6c, tayang Senin, 28 Desember 2026, 06.00 WIB)
+
+### Minggu 6: Evaluasi dan arah 2027
+- [ ] Hari 36 (Keuangan pribadi): Evaluasi keuangan 2026 dalam 15 menit: tiga angka. [Belum dibuat]
+- [ ] Hari 37 (Psikologi uang): Kenapa resolusi keuangan gagal di Februari, dan cara membuatnya bertahan. [Belum dibuat]
+- [ ] Hari 38 (Kisah kekayaan): Satu tujuan kecil per kuartal (fiktif). [Belum dibuat]
+- [ ] Hari 39 (Keuangan pribadi): Menyusun tiga tujuan keuangan 2027 (lanjutan Hari 22). [Belum dibuat]
+- [ ] Hari 40 (Psikologi uang): Efek "awal baru": memanfaatkan momentum tanpa berlebihan. [Belum dibuat]
+- [ ] Hari 41 (Kisah kekayaan): Bangkit setelah tahun yang sulit (fiktif). [Belum dibuat]
+- [ ] Hari 42 (Komunitas/rekap): Satu tujuan keuanganmu di 2027? [Belum dibuat]
+
+### Minggu 7: Fondasi yang sering terlewat
+- [ ] Hari 43 (Keuangan pribadi): Dana darurat tahap 2: dari satu ke tiga bulan (lanjutan Hari 8). [Belum dibuat]
+- [ ] Hari 44 (Psikologi uang): Inflasi yang tak terasa: kenapa uang yang diam kehilangan daya beli. [Belum dibuat]
+- [ ] Hari 45 (Kisah kekayaan): Satu kejadian menghapus tabungan, dan perlunya perlindungan dasar (fiktif). [Belum dibuat]
+- [ ] Hari 46 (Keuangan pribadi): Perlindungan dasar (BPJS dan asuransi): apa yang perlu dicek, edukasi umum. [Belum dibuat]
+- [ ] Hari 47 (Psikologi uang): Bunga majemuk: waktu sering lebih penting daripada jumlah (angka ilustrasi). [Belum dibuat]
+- [ ] Hari 48 (Kisah kekayaan): Mulai menabung di usia berbeda, dengan pelajaran yang sama (fiktif). [Belum dibuat]
+- [ ] Hari 49 (Komunitas/rekap): Pilih topik untuk minggu depan. [Belum dibuat]
+
+### Minggu 8: Penghasilan, pajak, rekap
+- [ ] Hari 50 (Keuangan pribadi): Audit langganan: cek dan pangkas. [Belum dibuat]
+- [ ] Hari 51 (Psikologi uang): Harga versus nilai: biaya per pemakaian. [Belum dibuat]
+- [ ] Hari 52 (Kisah kekayaan): Penghasilan tambahan kecil dari keahlian (fiktif). [Belum dibuat]
+- [ ] Hari 53 (Keuangan pribadi): Membaca slip gaji dan garis besar SPT (arahkan ke situs resmi DJP). [Belum dibuat]
+- [ ] Hari 54 (Psikologi uang): Gaji naik tapi tak terasa: gaya hidup dan rasa cukup. [Belum dibuat]
+- [ ] Hari 55 (Kisah kekayaan): Dua tahun konsisten (fiktif). [Belum dibuat]
+- [ ] Hari 56 (Komunitas/rekap): Rekap 56 hari dan pilih tantangan berikutnya. [Belum dibuat]
