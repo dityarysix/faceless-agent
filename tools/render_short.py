@@ -1,4 +1,4 @@
-# render_short.py: short vertikal 1080x1920 untuk hari 4–28.
+# render_short.py: short vertikal 1080x1920 untuk hari 4–56.
 # Pemakaian: python3 render_short.py HARI OUT.mp4
 # Variabel lingkungan: SHORT_ROOT (folder sesi, berisi scratchpad/assets dan scratchpad/voice_shorts), SHORT_LOGO (berkas logo).
 import os, re, subprocess, sys, json
@@ -46,6 +46,13 @@ SHORT = {
     26: ("Rayakan kemajuan kecil tanpa boros", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
     27: ("Perjalanan panjang soal uang", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
     28: ("28 hari: pilih satu kebiasaan", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    29: ("Anggaran liburan akhir tahun", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    30: ("Kenapa sekalian dan mumpung bikin boros", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    31: ("Pisahkan dana liburan dan dana darurat", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    32: ("Bonus akhir tahun: bagi tiga pos", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    33: ("Cara menolak ajakan dengan sopan", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    34: ("Tutup tahun dengan catatan", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    35: ("Polling: pengeluaran liburan paling sulit ditahan", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
 }
 
 # latar per beat: (indeks kalimat awal, file gambar di scratchpad/assets/)
@@ -73,6 +80,13 @@ BEATS = {
     26: [(0, "gen26_a1.jpg"), (3, "f26_1.jpg"), (5, "gen26_a2.jpg"), (7, "f26_2.jpg"), (10, "gen26_a3.jpg")],
     27: [(0, "gen27_a1.jpg"), (3, "f27_1.jpg"), (5, "gen27_a2.jpg"), (7, "f27_2.jpg"), (8, "gen27_a3.jpg")],
     28: [(0, "gen28_a1.jpg"), (2, "f28_1.jpg"), (4, "gen28_a2.jpg"), (5, "f28_2.jpg"), (8, "gen28_a3.jpg")],
+    29: [(0, "gen29_a1.jpg"), (2, "f29_1.jpg"), (4, "gen29_a2.jpg"), (5, "f29_2.jpg"), (8, "gen29_a3.jpg")],
+    30: [(0, "gen30_a1.jpg"), (2, "f30_1.jpg"), (4, "gen30_a2.jpg"), (7, "f30_2.jpg"), (8, "gen30_a3.jpg")],
+    31: [(0, "gen31_a1.jpg"), (3, "f31_1.jpg"), (5, "gen31_a2.jpg"), (7, "f31_2.jpg"), (9, "gen31_a3.jpg")],
+    32: [(0, "gen32_a1.jpg"), (2, "f32_1.jpg"), (5, "gen32_a2.jpg"), (7, "f32_2.jpg"), (9, "gen32_a3.jpg")],
+    33: [(0, "gen33_a1.jpg"), (3, "f33_1.jpg"), (5, "gen33_a2.jpg"), (8, "f33_2.jpg"), (10, "gen33_a3.jpg")],
+    34: [(0, "gen34_a1.jpg"), (3, "f34_1.jpg"), (7, "gen34_a2.jpg"), (9, "f34_2.jpg"), (10, "gen34_a3.jpg")],
+    35: [(0, "gen35_a1.jpg"), (1, "f35_1.jpg"), (3, "gen35_a2.jpg"), (6, "f35_2.jpg"), (9, "gen35_a3.jpg")],
 }
 
 def dur(path):
@@ -140,7 +154,7 @@ def frame(t, D, title, beat_times, credit, subs):
     img = base_image(img_name).resize((W, H), Image.BILINEAR, box=(cx, cy, cx + cw, cy + ch))
     d = ImageDraw.Draw(img)
     d.text((80, HEAD_Y), "JEJAK MENUJU KAYA", font=F["k"], fill=AMBER)
-    label = f"Hari {DAY} dari 28"
+    label = f"Hari {DAY} dari {28 if DAY <= 28 else 56}"   # siklus 2 (Hari 29-56) dihitung berlanjut
     d.text((W - 80 - d.textlength(label, font=F["k"]), HEAD_Y), label, font=F["k"], fill=GREY)
     tag = "ilustrasi"
     d.text((W - 80 - d.textlength(tag, font=F["k"]), HEAD_Y + 50), tag, font=F["k"], fill=GREY)
