@@ -53,6 +53,13 @@ SHORT = {
     33: ("Cara menolak ajakan dengan sopan", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
     34: ("Tutup tahun dengan catatan", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
     35: ("Polling: pengeluaran liburan paling sulit ditahan", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    36: ("Evaluasi keuangan dalam 15 menit", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    37: ("Kenapa resolusi keuangan gagal di Februari", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    38: ("Satu tujuan kecil per kuartal", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    39: ("Susun tiga tujuan keuangan tahun baru", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    40: ("Efek awal baru: manfaatkan momentum", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    41: ("Bangkit setelah tahun yang sulit", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
+    42: ("Satu tujuan keuanganmu tahun ini?", "", "Cleveland Museum of Art (CC0) dan gambar AI (Creative Claw)"),
 }
 
 # latar per beat: (indeks kalimat awal, file gambar di scratchpad/assets/)
@@ -87,6 +94,13 @@ BEATS = {
     33: [(0, "gen33_a1.jpg"), (3, "f33_1.jpg"), (5, "gen33_a2.jpg"), (8, "f33_2.jpg"), (10, "gen33_a3.jpg")],
     34: [(0, "gen34_a1.jpg"), (3, "f34_1.jpg"), (7, "gen34_a2.jpg"), (9, "f34_2.jpg"), (10, "gen34_a3.jpg")],
     35: [(0, "gen35_a1.jpg"), (1, "f35_1.jpg"), (3, "gen35_a2.jpg"), (6, "f35_2.jpg"), (9, "gen35_a3.jpg")],
+    36: [(0, "gen36_a1.jpg"), (4, "f36_1.jpg"), (6, "gen36_a2.jpg"), (8, "f36_2.jpg"), (10, "gen36_a3.jpg")],
+    37: [(0, "gen37_a1.jpg"), (2, "f37_1.jpg"), (5, "gen37_a2.jpg"), (7, "f37_2.jpg"), (9, "gen37_a3.jpg")],
+    38: [(0, "gen38_a1.jpg"), (2, "f38_1.jpg"), (5, "gen38_a2.jpg"), (7, "f38_2.jpg"), (10, "gen38_a3.jpg")],
+    39: [(0, "gen39_a1.jpg"), (2, "f39_1.jpg"), (5, "gen39_a2.jpg"), (6, "f39_2.jpg"), (9, "gen39_a3.jpg")],
+    40: [(0, "gen40_a1.jpg"), (2, "f40_1.jpg"), (3, "gen40_a2.jpg"), (6, "f40_2.jpg"), (9, "gen40_a3.jpg")],
+    41: [(0, "gen41_a1.jpg"), (3, "f41_1.jpg"), (5, "gen41_a2.jpg"), (8, "f41_2.jpg"), (10, "gen41_a3.jpg")],
+    42: [(0, "gen42_a1.jpg"), (1, "f42_1.jpg"), (3, "gen42_a2.jpg"), (4, "f42_2.jpg"), (7, "gen42_a3.jpg")],
 }
 
 def dur(path):
