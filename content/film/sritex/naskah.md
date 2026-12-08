@@ -186,3 +186,12 @@ LAYAR: Dakwaan jaksa: kerugian negara Rp1,35 triliun · Vonis 14 dan 12 tahun be
 10.6 Sritex pernah membuat seragam untuk para tentara.
 10.7 Kisahnya kini menjadi pengingat bagi siapa pun yang sedang tumbuh cepat.
 10.8 Seberapa kuat fondasimu, ketika badai datang?
+
+## Penutup channel (±0:15)
+
+11.1 Terima kasih sudah menonton Jejak Menuju Kaya.
+11.2 Menurutmu, apa pelajaran terbesar dari kisah Sritex?
+11.3 Tulis di kolom komentar.
+11.4 Dan jangan lupa subscribe, supaya tidak ketinggalan cerita berikutnya.
+
+LAYAR: Jejak Menuju Kaya · SUBSCRIBE · Apa pelajaran terbesar dari kisah Sritex? Tulis di kolom komentar.

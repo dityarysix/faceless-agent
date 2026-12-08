@@ -129,3 +129,6 @@ Tanda: **N** = kalimat narasi/retorika tanpa fakta baru; **H** = hitungan dari a
 - 10.2 sampai 10.5: O.
 - 10.6: §3 Sejarah (seragam militer).
 - 10.7, 10.8: O.
+
+## Penutup channel
+- 11.1 sampai 11.4: N (ajakan penonton; teks disetujui pengguna 2026-12-08).
