@@ -48,7 +48,7 @@ Kalender ini hanya untuk short (video vertikal pendek). Video panjang dicatat te
 
 ## Siklus 2 (Hari 29–56, tayang 22 Desember 2026 – 18 Januari 2027)
 
-Hari 29–56 melanjutkan penomoran Hari 1–28; label di video: "Hari N dari 56". Pola harian sama (Keuangan pribadi, Psikologi uang, Kisah kekayaan, Komunitas/rekap setiap Senin). Topik pajak dan asuransi hanya edukasi umum, tanpa produk atau janji hasil. Status Minggu 6–8 masih usulan sampai naskahnya dibuat.
+Hari 29–56 melanjutkan penomoran Hari 1–28; label di video: "Hari N dari 56". Pola harian sama (Keuangan pribadi, Psikologi uang, Kisah kekayaan, Komunitas/rekap setiap Senin). Topik pajak dan asuransi hanya edukasi umum, tanpa produk atau janji hasil. Minggu 5–6 sudah dijadwalkan; status Minggu 7–8 masih usulan sampai naskahnya dibuat.
 
 ### Minggu 5: Akhir tahun tanpa jebol
 - [ ] Hari 29 (Keuangan pribadi): Anggaran liburan akhir tahun: tetapkan batas sebelum jalan dan belanja. [Dijadwalkan] (video ID sfB8YNBIZno, tayang Selasa, 22 Desember 2026, 06.00 WIB)
@@ -60,13 +60,13 @@ Hari 29–56 melanjutkan penomoran Hari 1–28; label di video: "Hari N dari 56"
 - [ ] Hari 35 (Komunitas/rekap): Polling: pengeluaran liburan mana yang paling sulit ditahan? [Dijadwalkan] (video ID d_Nmel8zC6c, tayang Senin, 28 Desember 2026, 06.00 WIB)
 
 ### Minggu 6: Evaluasi dan arah 2027
-- [ ] Hari 36 (Keuangan pribadi): Evaluasi keuangan 2026 dalam 15 menit: tiga angka. [Belum dibuat]
-- [ ] Hari 37 (Psikologi uang): Kenapa resolusi keuangan gagal di Februari, dan cara membuatnya bertahan. [Belum dibuat]
-- [ ] Hari 38 (Kisah kekayaan): Satu tujuan kecil per kuartal (fiktif). [Belum dibuat]
-- [ ] Hari 39 (Keuangan pribadi): Menyusun tiga tujuan keuangan 2027 (lanjutan Hari 22). [Belum dibuat]
-- [ ] Hari 40 (Psikologi uang): Efek "awal baru": memanfaatkan momentum tanpa berlebihan. [Belum dibuat]
-- [ ] Hari 41 (Kisah kekayaan): Bangkit setelah tahun yang sulit (fiktif). [Belum dibuat]
-- [ ] Hari 42 (Komunitas/rekap): Satu tujuan keuanganmu di 2027? [Belum dibuat]
+- [ ] Hari 36 (Keuangan pribadi): Evaluasi keuangan 2026 dalam 15 menit: tiga angka. [Dijadwalkan] (video ID 0j56HcktFrE, tayang Selasa, 29 Desember 2026, 06.00 WIB)
+- [ ] Hari 37 (Psikologi uang): Kenapa resolusi keuangan gagal di Februari, dan cara membuatnya bertahan. [Dijadwalkan] (video ID ilALLrkGomg, tayang Rabu, 30 Desember 2026, 06.00 WIB)
+- [ ] Hari 38 (Kisah kekayaan): Satu tujuan kecil per kuartal (fiktif). [Dijadwalkan] (video ID J43VaKdcjyQ, tayang Kamis, 31 Desember 2026, 06.00 WIB)
+- [ ] Hari 39 (Keuangan pribadi): Menyusun tiga tujuan keuangan 2027 (lanjutan Hari 22). [Dijadwalkan] (video ID fI7zKJ7RNYE, tayang Jumat, 1 Januari 2027, 06.00 WIB)
+- [ ] Hari 40 (Psikologi uang): Efek "awal baru": memanfaatkan momentum tanpa berlebihan. [Dijadwalkan] (video ID a_RyaJgyv7w, tayang Sabtu, 2 Januari 2027, 06.00 WIB)
+- [ ] Hari 41 (Kisah kekayaan): Bangkit setelah tahun yang sulit (fiktif). [Dijadwalkan] (video ID E3JYYrj7Mxc, tayang Minggu, 3 Januari 2027, 06.00 WIB)
+- [ ] Hari 42 (Komunitas/rekap): Satu tujuan keuanganmu di 2027? [Dijadwalkan] (video ID qO6fPqTmiSA, tayang Senin, 4 Januari 2027, 06.00 WIB)
 
 ### Minggu 7: Fondasi yang sering terlewat
 - [ ] Hari 43 (Keuangan pribadi): Dana darurat tahap 2: dari satu ke tiga bulan (lanjutan Hari 8). [Belum dibuat]
