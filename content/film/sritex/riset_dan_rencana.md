@@ -165,6 +165,17 @@ Berkas: [L1] laporan keuangan tahunan 2023 (koreksi, diumumkan 22 Agt 2024, sura
 - PT didirikan dengan akta 22 Mei 1978; Pernyataan Pendaftaran IPO dinyatakan efektif 7 Juni 2013; 5.600.000.000 saham baru bernominal Rp100 [L2].
 - Belum terverifikasi dari sumber primer: angka 2019-2021, termasuk liabilitas akhir 2020 (laporan sebelum 2023 tidak muncul di pencarian BEI), utang bank per kreditur, dan kas akhir 2020. Angka 2019-2021 tetap bersumber dari berita (bagian 3).
 
+### 5.7 Tambahan untuk naskah (halaman dibuka di Chrome pengguna, 2026-12-08)
+| Butir | Nilai | Kutipan verbatim | Sumber | Status |
+|---|---|---|---|---|
+| Rupiah liabilitas akhir 2020 | US$1,17 miliar = Rp16,96 triliun (kurs 14.500) | "sepanjang 2021 dari US$1,17 miliar setara Rp16,96 triliun menjadi US$1,63 miliar" [V1a] (angka awal = akhir 2020; kurs 14.500 adalah kurs yang dipakai artikel Mei 2022) | Bisnis (1) | pakai; menggantikan Rp17,1 T di bagian 3 |
+| Alasan pembatalan perdamaian | pengadilan menyatakan Sritex dan tiga anak usaha lalai memenuhi kewajiban kepada pemohon | "telah lalai untuk memenuhi isi Perjanjian Perdamaian" [V2a]; "telah lalai dalam memenuhi kewajiban pembayarannya kepada Pemohon" [V3a] | Hukumonline, Bisnis, CNBC (3) [V2a V3a V4a] | LAYAK |
+| Indo Bharat Rayon | kreditur Sritex | "PT IBR adalah kreditur perusahaan" [V4a] | CNBC (1) | boleh dipakai |
+| Denda tiap terdakwa | Rp1 M untuk Iwan Setiawan dan untuk Iwan Kurniawan | "Wawan Lukminto juga dijatuhi untuk membayar denda Rp 1 miliar" [V5a] (Wawan = Iwan Kurniawan Lukminto) | Detik [V5a]; Kumparan menyebut denda Rp1 M [V6a] | pakai "masing-masing" |
+| Pemilik | keluarga Lukminto | "Kakak beradik pemilik PT Sritex" [V6a] | Kumparan (1) | boleh dipakai |
+
+Sumber: [V1a] Bisnis 31 Mei 2022 https://market.bisnis.com/read/20220531/192/1538634/sritex-sril-rugi-rp1566-triliun-ekuitas-jadi-negatif-pada-2021 ; [V2a] Hukumonline 24 Okt 2024 https://www.hukumonline.com/berita/a/perjanjian-perdamaian-dibatalkan--pt-sritex-jatuh-pailit-lt671a4cda04731/ ; [V3a] Bisnis 24 Okt 2024 https://ekonomi.bisnis.com/read/20241024/257/1810305/raksasa-tekstil-sritex-sril-resmi-dinyatakan-pailit ; [V4a] CNBC 30 Okt 2024 https://www.cnbcindonesia.com/market/20241030101540-17-584119/ini-perusahaan-yang-bikin-sritex-pailit-ternyata-konglomerasi-india ; [V5a] Detik 10 Mei 2026 https://www.detik.com/jateng/hukum-dan-kriminal/d-8482637/hukuman-duo-bos-sritex-balikin-duit-negara-rp-1-3-t ; [V6a] Kumparan 6 Mei 2026 https://kumparan.com/kumparannews/kakak-beradik-bos-sritex-divonis-14-dan-12-tahun-penjara-27LWXu71EvG
+
 ## 6. Rencana produksi
 1. Naskah: dari bagian 2 dan 3 saja; tiap kalimat bertanda sumber di catatan; `reviewer` (Opus) memeriksa fakta dan bahasa; pengguna menyetujui.
 2. Narasi: Hope, ±1.500 kata, tiap bab satu berkas, normalisasi loudness seperti Shorts (I=-14), cek durasi per bab.
