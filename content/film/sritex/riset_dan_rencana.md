@@ -17,7 +17,7 @@ Dibuat 2026-12-08. Status: riset tahap 2 selesai sebagian; naskah BELUM ditulis.
 | Bab | Waktu | Kata | Isi |
 |---|---|---|---|
 | 1. Pembuka | 0:45 | 90 | 1 Maret 2025: pabrik berhenti, lebih dari 10 ribu pekerja kehilangan pekerjaan. Pertanyaan: bagaimana perusahaan yang pernah menyeragamkan militer NATO bisa jatuh? |
-| 2. Dari kios ke raksasa | 1:45 | 210 | Kios di Pasar Klewer 1966; PT 1978; pabrik tenun 1982; empat lini produksi 1992; seragam NATO dan tentara Jerman (1994); ekspansi diresmikan Presiden Jokowi, investasi Rp2,6 T (April 2017) |
+| 2. Dari kios ke raksasa | 1:45 | 210 | Kios di Pasar Klewer 1966; PT 1978; pabrik tenun 1982; empat lini produksi 1992; seragam NATO dan tentara Jerman (1994); ekspansi diresmikan Presiden Jokowi, investasi Rp2,6 T (2017) |
 | 3. IPO 2013 | 1:00 | 120 | IPO 2013 kode SRIL, harga Rp240 per saham. Dana IPO hanya bila terverifikasi |
 | 4. Beban yang menumpuk | 1:30 | 180 | Obligasi global dolar AS; penjualan 2020 US$1,28 M (puncak); utang akhir 2020 US$1,17 M (≈Rp17 T); 28 bank |
 | 5. Titik retak 2021 | 1:30 | 180 | PKPU diajukan April 2021 (CV Prima Karya, tagihan Rp5,5 M); PKPU sementara 6 Mei 2021; saham disuspensi 18 Mei 2021; gagal bayar MTN US$25 juta; rugi 2021 US$1,08 M; ekuitas negatif |
@@ -46,7 +46,7 @@ Teks layar (angka dolar + rupiah) ditaruh di lower-third. Setiap bab 4–9 memua
 
 ### Sejarah
 - 1966 kios Pasar Klewer; 1978 PT; 1982 pabrik tenun; 1992 empat lini produksi; 1994 seragam NATO dan tentara Jerman ✔ (CNN profil 24 Okt 2024; CNBC 20 Mei 2022); IPO 2013 kode SRIL, harga Rp240 ✔ Katadata. "Lebih dari 30 negara" seragam militer ✔ CNBC 2022, Detik 2024. Ekspor 53% (2017) ✔ CNBC 23 Jan 2018.
-- Investasi ekspansi Rp2,6 T ✔ Detik/Katadata 27 Jun 2024; tulis "April 2017" (tanggal 21 hanya cuplikan Viva).
+- Investasi ekspansi Rp2,6 T ✔ Detik/Katadata 27 Jun 2024; peresmian oleh Jokowi: tulis "2017" (tahun ✔ Katadata; bulan April dan tanggal 21 hanya cuplikan, belum terverifikasi).
 - Huddleston Indonesia 59,03% ✔ Katadata 15 Apr 2026. Delisting efektif 10 Nov 2026 ✔ CNBC dan Katadata (dasar hukum berbeda: tulis tanggal saja).
 - Pemilik: keluarga Lukminto. Dalam perkara: Iwan Setiawan Lukminto Komisaris Utama, Iwan Kurniawan Lukminto Direktur Utama ✔ Antara 12 Mei 2026.
 
@@ -60,18 +60,40 @@ Uniqlo, H&M, Inditex, Hugo Boss sebagai pelanggan (tidak ada sumber terbuka); "R
 - Kasasi MA ditolak, nomor 1345 K/Pdt.Sus-Pailit/2024, tanggal 18 Des 2024, amar "tolak"; berkekuatan hukum tetap ✔ CNN 20 Des 2024, Katadata 19 Des 2024, Liputan6 20 Des 2024.
 - Iwan Setiawan Lukminto tersangka korupsi kredit, 21 Mei 2025 (Jampidsus, Abdul Qohar) ✔ Detik; judul Tempo, Kontan, Katadata, CNBC. Iwan Kurniawan Lukminto tersangka 13 Agt 2025 (Kapuspenkum Anang Supriatna) ✔ CNBC 14 Agt 2025. TPPU: ditetapkan 1 Sep 2025, diumumkan 12 Sep 2025 ✔ Detik, CNBC.
 - Kerugian negara: Rp1,088 T ("kurang lebih", dihitung BPK) ✔ CNBC 14 Agt 2025, Detik 12 Sep 2025. Dakwaan jaksa 22 Des 2025: Rp1,35 T (audit BPK) ✔ Detik 6 Jan 2026. Pemberitaan vonis membulatkan ke Rp1,3 T ✔ Antara 12 Mei 2026.
-- Vonis Pengadilan Tipikor Semarang **6 Mei 2026**: Iwan Setiawan Lukminto 14 tahun (tuntutan 16 tahun) ✔ kutipan hakim di Detik; Iwan Kurniawan Lukminto 12 tahun (judul Tirto, Tempo, Detik). JPU dan penasihat hukum terdakwa menyatakan banding hari itu juga ✔ Antara 12 Mei 2026. Jadi belum berkekuatan hukum tetap.
-- Tiga bankir divonis bebas 8 Mei 2026 (Supriyatno, Yuddy Renaldi, Dicky Syahbandinata) ✔ Detik; Kejagung: "menghormati putusan" ✔ Detik 8 Mei 2026. JPU kasasi atas putusan bebas delapan bankir, 11 Mei 2026 ✔ Antara dan Hukumonline 12 Mei 2026 (delapan: BJB tiga, Bank Jateng tiga, Bank DKI dua). Mantan Dirut Bank DKI Zainuddin Mappa divonis 6 tahun ✔ Antara.
+- Vonis Pengadilan Tipikor Semarang **6 Mei 2026**: Iwan Setiawan Lukminto 14 tahun (tuntutan 16 tahun) ✔ kutipan hakim di Detik; Iwan Kurniawan Lukminto 12 tahun (judul Tirto, Tempo, Detik). JPU dan penasihat hukum terdakwa menyatakan banding (tanggal pernyataan tidak terverifikasi; artikel Antara dan Detik terbit 12 Mei 2026). Jadi belum berkekuatan hukum tetap.
+- Tiga bankir (Supriyatno, Yuddy Renaldi, Dicky Syahbandinata) divonis bebas Mei 2026 (tanggal 7 atau 8 Mei: konflik, lihat bagian 5). Kejagung: "menghormati putusan" ✔ Detik 8 Mei 2026. JPU kasasi atas putusan bebas delapan bankir, 11 Mei 2026 ✔ Antara dan Hukumonline 12 Mei 2026 (delapan: BJB tiga, Bank Jateng tiga, Bank DKI dua). Mantan Dirut Bank DKI Zainuddin Mappa divonis 6 tahun ✔ Antara. Satu laporan menyebut MA menolak kasasi itu (2 Okt 2026): belum terverifikasi, lihat bagian 5. Butir di blok ini yang kurang dari 3 media: lihat baris "Butir LAYAK lama" di bagian 5.
 
 ### TIDAK LAYAK sampai terverifikasi (verifikasi ulang)
 Jumlah tersangka (11 atau 12); tanggal vonis bebas lima dari delapan bankir; angka kerugian yang dipakai hakim di putusan; uang pengganti Rp677 miliar (judul "divonis", artikel Detik menulis "dituntut"); denda subsider (190 vs 90 hari); kutipan hakim bahwa PKPU "direkayasa" (hanya dakwaan jaksa yang terkonfirmasi); judul Kompas TV "vonis 16 tahun" (bertentangan, itu tuntutan); nama hakim ketua pailit ("Moch Ansor" CNN vs "Muhammad Anshar Majid" Hukumonline); status banding setelah 12 Mei 2026; sindikasi BRI/BNI/LPEI Rp2,5 T; angka kredit per bank Kejagung.
 
-## 5. Yang masih perlu diverifikasi (riset lanjutan)
-1. Artikel penuh yang gagal dibuka: Antara (jateng, jatim), Kontan (nasional), Kompas TV, Detik (jateng), Tempo (403), Tirto (403), Kompas.
-2. Dana IPO 2013 dan tanggal 17 Juni 2013; tanggal peresmian Jokowi 21 April 2017.
-3. Detail vonis 6 Mei 2026: uang pengganti, denda, subsider, pertimbangan hakim.
-4. Status lelang aset kurator, pembayaran pesangon, dan banding setelah Mei 2026.
-5. Dokumen primer (putusan SIPP/MA, laporan keuangan audit, keterbukaan BEI) belum diakses.
+## 5. Hasil verifikasi tugas 1 (2026-12-08)
+Metode: `researcher` via WebFetch. Kutipan berasal dari RINGKASAN model, belum verbatim; cocokkan dengan teks artikel sebelum dipakai. Tempo dan Tirto TIDAK dibuka (403; Chrome pengguna belum tersambung). Syarat bab hukum: lebih dari 2 media (≥3).
+
+| Butir | Nilai | Media dibuka | Status |
+|---|---|---|---|
+| Pidana Iwan Setiawan | 14 th (tuntutan 16) | ANTARA 6 Mei 2026 14:56, CNN 6 Mei 2026 15:20 (+Detik, sesi lalu) | LAYAK |
+| Denda | Rp1 M, subsider 90 hari ("190 hari" hanya cuplikan Tempo/ANTARA Kalteng, tidak dibuka) | ANTARA, CNN (2) | TIDAK LAYAK |
+| Uang pengganti | Rp677 M, subsider 6 th kurungan; ANTARA dan CNN menulis vonis, Detik (sesi lalu) menulis "dituntut" | 3 (ANTARA, CNN: vonis; Detik: dituntut) | TIDAK LAYAK, konflik |
+| Pertimbangan hakim | kredit tiga bank daerah, laporan keuangan 2017-2019 "direkayasa"; memberatkan: tidak mengakui, kerugian besar | ANTARA, CNN (2) | TIDAK LAYAK |
+| Kerugian negara angka hakim | tidak terverifikasi; "Rp1,3 T" hanya di lead berita | - | TIDAK LAYAK |
+| Vonis bebas delapan bankir | 7 Mei (ANTARA x3, CNN x2) vs 8 Mei (Detik, Liputan6); Hukumonline "Kamis (8/5)" tidak konsisten (8 Mei 2026 = Jumat). Babay Farid Wazdi: 7 Mei (CNN, 1 media). 4 lain (Beny Riswandi, Pujiono, Suldiarta, Priagung Suprapto): tanpa tanggal | 5 media | KONFLIK; tulis "Mei 2026" |
+| Jumlah tersangka | 12 per 13 Agt 2025 (ANTARA: "tersangka ke-12", sebelumnya 11; CNN: 11 sebelum Iwan Kurniawan). Penambahan sesudahnya belum dicek | 2 | TIDAK LAYAK |
+| PKPU "direkayasa" (hakim) | klaim terpisah dari baris pertimbangan hakim di atas (laporan keuangan); hanya ringkasan model atas CNN 6 Mei 2026 | 1 | TIDAK LAYAK |
+| Banding | JPU dan penasihat hukum menyatakan banding; TANGGAL pernyataan tidak terverifikasi (artikel 12 Mei 2026); hasil banding tidak ditemukan | ANTARA, Detik (2) | TIDAK LAYAK; pakai hanya "belum berkekuatan hukum tetap" |
+| Kasasi bankir ditolak MA | Detik 2 Okt 2026 (satu laporan; tanggal putusan MA tidak ada) | 1 | TIDAK LAYAK |
+| IPO 2013 | harga Rp240, 5,6 miliar saham baru ✔ Katadata. Tanggal: Katadata menulis 17 JULI 2013, cuplikan menulis 17 Juni. Dana Rp1,344 T: hanya cuplikan (5,6 miliar x Rp240 = Rp1,344 T, hitungan, bukan sumber) | 1 (Katadata) | tanggal dan dana belum terverifikasi |
+| Peresmian Jokowi | tahun 2017 ✔ Katadata; bulan April dan tanggal 21 tidak terverifikasi | 1 | tulis "2017" |
+| Hakim ketua pailit | "Moch Ansor" (CNN) vs "Muhammad Anshar Majid" (Hukumonline x2) | 2 | tidak ditulis di naskah |
+| Lelang/pesangon | terbaru terverifikasi: kurator 3 Mar 2025 (CNN) "setelah appraisal baru lelang"; Republika 3 Feb 2026 hanya cuplikan | 1 | pakai hanya pernyataan kurator 3 Mar 2025; jangan klaim perkembangan 2026 |
+| Butir LAYAK lama (bagian 4) di bawah 3 media | Kejagung "menghormati putusan" (1: Detik); JPU kasasi 11 Mei (2: Antara, Hukumonline); Zainuddin Mappa 6 th (1: Antara); Iwan Kurniawan 12 th (judul Tirto/Tempo/Detik; Tempo dan Tirto belum dibuka, jadi 1 yang dibaca); kerugian Rp1,088 T (2: CNBC, Detik); Rp1,35 T (1: Detik) | lihat nilai | BELUM LAYAK untuk bab hukum sampai media ke-3 (via Chrome) atau pakai kata umum |
+
+Media yang benar-benar dibuka: Katadata, CNN, Hukumonline, ANTARA, Detik, Liputan6 (6). Host gagal (DNS atau 403): Tempo, Tirto, kompas.tv, CNBC, Bisnis, Kompas regional, Republika, dll.
+
+### Masih terbuka
+1. Tempo dan Tirto via Chrome pengguna (belum tersambung); cocokkan semua kutipan secara verbatim.
+2. Butir "TIDAK LAYAK" di atas perlu media ke-3, atau ditulis dengan kata umum, atau dibuang.
+3. Dokumen primer (putusan SIPP/MA, prospektus, keterbukaan BEI) belum diakses.
+4. Artikel penuh yang belum dibuka: Kontan nasional, Kompas TV, Detik jateng, Antara jateng/jatim, Kompas regional.
 
 ## 6. Rencana produksi
 1. Naskah: dari bagian 2 dan 3 saja; tiap kalimat bertanda sumber di catatan; `reviewer` (Opus) memeriksa fakta dan bahasa; pengguna menyetujui.
@@ -94,4 +116,10 @@ Jumlah tersangka (11 atau 12); tanggal vonis bebas lima dari delapan bankir; ang
 - Katadata: https://katadata.co.id/amp/berita/industri/67cfd7360960a/menaker-ungkap-11025-pekerja-sritex-group-kena-phk-sejak-agustus-2024 ; https://katadata.co.id/finansial/korporasi/676422b890ea9/kasasi-ditolak-ma-raksasa-tekstil-sritex-sril-pailit ; https://katadata.co.id/berita/industri/667e7130111fe/kisah-sritex-dulu-kebanggaan-jokowi-kini-nyaris-bangkrut
 - Liputan6: https://www.liputan6.com/bisnis/read/5843313/mahkamah-agung-tolak-kasasi-sritex-resmi-pailit ; https://www.liputan6.com/bisnis/read/5938345/sritex-resmi-tutup-per-1-maret-2025-phk-10665-karyawan
 - Hukumonline: https://www.hukumonline.com/berita/a/perjanjian-perdamaian-dibatalkan--pt-sritex-jatuh-pailit-lt671a4cda04731/ ; https://www.hukumonline.com/berita/a/kejagung-ajukan-kasasi-atas-vonis-bebas-8-bankir-pada-kasus-sritex-lt6a03125844d84/
+- Tambahan sesi 2026-12-08 (dibuka `researcher`, ringkasan model; belum diperiksa ulang):
+  - ANTARA: https://www.antaranews.com/berita/5556343/komisaris-utama-pt-sritex-iwan-setiawan-lukminto-divonis-14-tahun ; https://www.antaranews.com/berita/5557911/kepala-divisi-korporasi-bjb-divonis-bebas-perkara-korupsi-sritex ; https://www.antaranews.com/berita/5558832/kasus-sritex-eks-dirut-bank-jateng-juga-divonis-bebas ; https://www.antaranews.com/berita/5559692/kejagung-jpu-pelajari-dahulu-vonis-bebas-tiga-terdakwa-kasus-sritex ; https://www.antaranews.com/berita/5036197/ditetapkan-tersangka-iwan-kurniawan-bantah-terlibat-kasus-sritex
+  - CNN: https://www.cnnindonesia.com/nasional/20260506150105-12-1355785/komisaris-utama-pt-sritex-iwan-setiawan-lukminto-divonis-14-tahun-bui ; https://www.cnnindonesia.com/nasional/20260507163342-12-1356229/hakim-vonis-bebas-mantan-dirut-bjb-di-kasus-sritex ; https://www.cnnindonesia.com/nasional/20260508103723-12-1356443/eks-direktur-bank-dki-babay-parid-divonis-bebas-dalam-kasus-sritex ; https://www.cnnindonesia.com/nasional/20250813203218-12-1262174/kejagung-tetapkan-dirut-sritex-iwan-kurniawan-tersangka-korupsi ; https://www.cnnindonesia.com/ekonomi/20250303151547-92-1204483/kurator-pastikan-belum-ada-investor-lirik-aset-sritex/amp
+  - Detik: https://news.detik.com/berita/d-8481236/kata-kejagung-buntut-vonis-bebas-3-terdakwa-perkara-sritex ; https://news.detik.com/berita/d-8486312/jaksa-ajukan-kasasi-lawan-vonis-bebas-8-terdakwa-kasus-korupsi-sritex ; https://news.detik.com/berita/d-8690063/kasasi-ditolak-kejagung-segera-bebaskan-8-terdakwa-kasus-sritex
+  - Liputan6: https://www.liputan6.com/regional/read/6380996/mantan-dirut-bank-jateng-divonis-bebas-di-kasus-sritex
+  - Katadata (IPO): https://katadata.co.id/finansial/bursa/6af2712da2179/akhir-kisah-raksasa-tekstil-sritex-sril-di-bei-delisting-setelah-13-tahun-ipo
 - Detik: https://news.detik.com/berita/d-7925860/kejagung-tetapkan-bos-sritex-tersangka-korupsi-kredit-bank-rp-692-miliar ; https://news.detik.com/berita/d-8108604/kejagung-tetapkan-kakak-adik-bos-sritex-sebagai-tersangka-tppu ; https://news.detik.com/berita/d-8294046/didakwa-rugikan-negara-rp-1-35-t-dua-bos-sritex-tak-terima ; https://news.detik.com/berita/d-8477070/bos-sritex-iwan-lukminto-divonis-14-tahun-penjara-di-kasus-korupsi-kredit ; https://news.detik.com/berita/d-8479869/3-terdakwa-kasus-korupsi-kredit-sritex-divonis-bebas ; https://news.detik.com/berita/d-8480267/kejagung-respons-vonis-bebas-3-terdakwa-kasus-korupsi-kredit-sritex
