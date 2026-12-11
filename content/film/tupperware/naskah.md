@@ -29,8 +29,8 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 2.8 Tahun seribu sembilan ratus empat puluh delapan, pasangan Tom dan Anne Damigella mulai menjual Tupperware di Massachusetts.
 2.9 Tahun seribu sembilan ratus lima puluh satu, Brownie Wise mulai memimpin penjualan.
 2.10 Belakangan, Tupper memutuskan menjual Tupperware hanya lewat pesta di rumah.
-2.11 Menurut PBS, ia mengambil model Stanley Home Products sebagai titik awal.
-2.12 Tupperware pun tidak dijual di rak toko.
+2.11 Menurut PBS, Brownie Wise dan timnya mengambil model Stanley Home Products sebagai titik awal.
+2.12 Tupperware pun tidak lagi dijual di rak toko.
 2.13 Ia berpindah ke ruang tamu, ke tangan tuan rumah, dan ke obrolan sesama tetangga.
 2.14 Pada bulan Juli seribu sembilan ratus lima puluh delapan, Tupper menjual perusahaannya kepada Rexall seharga enam belas juta dolar.
 
@@ -40,7 +40,7 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 3.2 Menurut FundingUniverse, sebuah direktori sejarah perusahaan, pada tahun seribu sembilan ratus lima puluh empat Tupperware memiliki hampir sembilan ribu konsultan independen.
 3.3 Pada tiga puluh satu Mei seribu sembilan ratus sembilan puluh enam, Tupperware menjadi perusahaan publik yang berdiri sendiri.
 3.4 Dokumen pendaftarannya tahun itu menyebut produknya dijual di lebih dari seratus negara.
-3.5 Dokumen yang sama menyebut seribu enam ratus tujuh puluh distributor, empat puluh empat ribu manajer, dan tujuh ratus sembilan puluh ribu dealer di seluruh dunia.
+3.5 Dokumen yang sama menyebut lebih dari seribu enam ratus tujuh puluh distributor, empat puluh empat ribu manajer, dan tujuh ratus sembilan puluh ribu dealer di seluruh dunia.
 3.6 Pada dua ribu dua belas, laporan tahunannya menyebut tenaga penjual independen sebanyak dua koma delapan juta orang.
 3.7 Istilah di dua dokumen itu berbeda, jadi angkanya tidak bisa dibandingkan langsung.
 3.8 Tetapi gambarannya jelas.
@@ -51,11 +51,10 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 
 4.1 Di Indonesia, Tupperware hadir sejak tahun seribu sembilan ratus sembilan puluh satu.
 4.2 Dalam liputan Mojok, Tupperware dikenang lewat arisan.
-4.3 Seorang ibu yang diwawancarai Okezone mengaku membeli Tupperware dengan mencicil.
-4.4 Seorang lagi bangga dengan lemarinya yang berisi produk Tupperware satu warna.
+4.3 Dalam kutipan BBC News Indonesia yang dimuat Okezone, seorang ibu mengaku sebenarnya membeli Tupperware dengan mencicil.
+4.4 Narasumber lain mengenang teman-teman sekantornya yang bangga memamerkan lemari berisi produk Tupperware satu warna.
 4.5 Kesaksian seperti ini bukan data penjualan, tetapi menggambarkan bahwa Tupperware memiliki tempat di rumah banyak orang Indonesia.
 4.6 Laporan tahunan tahun dua ribu tiga belas menyebut Indonesia sebagai unit bisnis terbesar perusahaan.
-4.7 Laporan itu juga menyebut penjualan dua unitnya, Fuller Meksiko dan Indonesia, melampaui dua ratus juta dolar.
 4.8 Pada tanggal dua Desember dua ribu lima belas, Kontan mengutip pimpinan Tupperware Indonesia.
 4.9 Perusahaan memiliki tujuh puluh empat distributor dan dua ratus tiga puluh ribu tenaga penjual.
 4.10 Lima puluh persen penjualannya ada di Pulau Jawa.
@@ -75,7 +74,8 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 5.7 Pada akhir dua ribu dua puluh dua, jumlah karyawannya sekitar enam ribu enam ratus orang, tiga puluh lima persen lebih sedikit dibanding akhir dua ribu dua puluh satu.
 5.8 Mengapa penjualan menurun?
 5.9 Penyebabnya belum tentu tunggal, dan di Indonesia belum ada data pasar yang kuat.
-5.10 Yang ada baru pendapat para pengamat.
+5.10 Ada pernyataan perusahaan sendiri, dan ada pendapat para pengamat.
+5.10b Menurut Manufacturing Dive, dalam dokumen kebangkrutannya perusahaan menyebut perubahan perilaku konsumen, sentimen antiplastik, kekurangan di pemasaran, dan infrastruktur yang belum berkembang sebagai faktor di balik kebangkrutan.
 5.11 Pakar pemasaran Purjono Agus Suhendro berpendapat bahwa merek ini lekat dengan penjualan berjejaring, dan generasi milenial tidak tertarik pada pola itu.
 5.12 Itu pendapatnya, bukan fakta yang sudah teruji.
 
@@ -86,7 +86,7 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 6.3 Dalam bahasa akuntansi, ini disebut keraguan atas going concern.
 6.4 Dua puluh sembilan Maret dua ribu dua puluh empat, keraguan itu disampaikan lagi.
 6.5 Sementara itu, perusahaan menjual aset.
-6.6 Pada dua ribu dua puluh tiga, gudang dan kantor komersialnya di Indonesia dijual.
+6.6 Pada dua ribu dua puluh tiga, gudang dan kantor komersialnya di Indonesia dijual, dan gudangnya disewa kembali.
 6.7 Hasil bersih penjualan sejumlah aset properti di Indonesia sekitar sepuluh koma empat juta dolar.
 6.8 Penjualan itu tercatat pada pertengahan dua ribu dua puluh tiga, kurang dari dua tahun sebelum Tupperware Indonesia berhenti beroperasi.
 6.9 Antara peringatan pertama dan pengajuan kebangkrutan, ada jarak sekitar tujuh belas bulan.
@@ -95,10 +95,10 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 
 7.1 Sekarang kita sampai pada ironi yang ada di judul film ini.
 7.2 Tupperware dikenal sebagai wadah yang tahan lama.
-7.3 Philadelphia Inquirer pada September dua ribu dua puluh empat mengutip pengguna media sosial yang mengaku produknya begitu awet, sehingga mereka tidak merasa perlu menambah stok.
+7.3 Washington Post, dalam artikel yang dimuat ulang Philadelphia Inquirer pada September dua ribu dua puluh empat, mengutip pengguna media sosial yang mengaku produknya begitu awet, sehingga mereka tidak merasa perlu menambah stok.
 7.4 Apakah ini merupakan penyebab kebangkrutan?
 7.5 Kami tidak menemukan analis atau dokumen perusahaan yang menyatakan bahwa keawetan inilah penyebab bangkrutnya Tupperware.
-7.6 Yang tercatat dalam dokumen adalah hal lain: penjualan turun, tenaga penjual di Indonesia yang kurang aktif menurut laporan dua ribu sembilan belas, dan utang lebih dari satu koma dua miliar dolar saat mengajukan kebangkrutan.
+7.6 Yang tercatat adalah hal lain: penjualan turun, tenaga penjual di Indonesia yang kurang aktif menurut laporan dua ribu sembilan belas, faktor-faktor yang disebut perusahaan dalam dokumen kebangkrutannya, dan utang lebih dari satu koma dua miliar dolar saat mengajukan kebangkrutan.
 7.7 Jadi kontras antara wadah yang awet dan perusahaan yang tidak, lebih tepat disebut ironi, bukan penjelasan.
 
 ## Bab 8. Pengadilan kebangkrutan (±1:05)
@@ -127,6 +127,7 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 9.6 Mereka juga menulis, terima kasih telah menjadikan Tupperware lebih dari sekadar produk.
 9.7 Pada tiga belas April, Kementerian Ketenagakerjaan menyatakan belum ada laporan pemutusan hubungan kerja.
 9.8 Pernyataan itu disampaikan Direktur Jenderal Indah Anggoro Putri.
+9.8b Ia menambahkan, tidak semua PHK harus diadukan ke Kemnaker; menurutnya, kalau PHK disepakati kedua pihak, itu tidak apa-apa.
 9.9 Said Iqbal dari serikat pekerja KSPI mengatakan tidak ada informasi soal jumlah buruh terdampak.
 9.10 Ia menyebut sistem penjualannya berbentuk MLM.
 9.11 Itu penilaian serikat pekerja.
