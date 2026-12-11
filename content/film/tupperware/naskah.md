@@ -1,6 +1,6 @@
 # Naskah: Tupperware Bangkrut: Wadahnya Awet, Perusahaannya Tidak
 
-DRAF 2, 2026-12-11 (setelah pemeriksaan reviewer atas draf 1). Belum disetujui pemilik channel. Narator: Hope (sama dengan film Sritex). Nomor di awal baris tidak dibaca. Sumber tiap kalimat ada di `catatan_sumber.md` (di repo). Baris "LAYAR" adalah teks di layar, bukan narasi. Judul kerja dan pendekatan "awet sebagai kontras citra, bukan sebab" disetujui pemilik channel 2026-12-11.
+FINAL, disetujui pemilik channel 2026-12-11 (setelah pencocokan sumber dengan teks mentah dan pemeriksaan reviewer). Narator: Hope (sama dengan film Sritex). Nomor di awal baris tidak dibaca. Sumber tiap kalimat ada di `catatan_sumber.md` (di repo). Baris "LAYAR" adalah teks di layar, bukan narasi. Judul kerja dan pendekatan "awet sebagai kontras citra, bukan sebab" disetujui pemilik channel 2026-12-11.
 
 ## Bab 1. Pembuka (±0:40)
 
