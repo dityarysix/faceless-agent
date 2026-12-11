@@ -91,12 +91,12 @@ Kalimat naskah yang aman:
 Durasi target 10-12 menit. Format dan gaya mengikuti film Sritex.
 
 1. **Pembuka (0:00)**: ucapan terakhir Tupperware Indonesia ("33 tahun bukanlah waktu yang singkat") dan pertanyaan: bagaimana wadah yang diwariskan antargenerasi bisa berakhir di pengadilan?
-2. **Dari plastik sisa perang ke dapur dunia**: Earl Tupper 1938, tutup kedap udara, penjualan tersendat di toko, lalu 1951 pesta Tupperware (Brownie Wise). (Hanya 1938, 1948, dan 1951 yang bersumber di berkas ini; "sisa perang" dan "penjualan tersendat di toko" sumber belum dikumpulkan.)
-3. **Pesta menjadi mesin penjualan**: model penjualan langsung, ekspansi global, puncak penjualan (sumber belum dikumpulkan).
+2. **Dari plastik DuPont ke dapur dunia**: Earl Tupper 1938, polietilena dari DuPont (waktu bertentangan antar sumber, hindari tahun; menurut Smithsonian, limbah penyulingan minyak), paten Tupper Seal 1949, pindah ke pesta rumah, lalu 1951 pesta Tupperware (Brownie Wise). Sumber dan larangan di bagian 3A. Alasan "pembeli tidak paham tutup" dan tahun peluncuran tidak bersumber, jangan dipakai.
+3. **Pesta menjadi mesin penjualan**: model penjualan langsung, Rexall 1958, spin-off publik 1996, skala tenaga penjual. Tanpa klaim "puncak" dan tanpa "ekspansi internasional pertama" (belum terverifikasi). Sumber di bagian 3A.
 4. **Tupperware di Indonesia (1991-2015)**: arisan dan pesta, 230.000 tenaga penjual, 74 distributor, unit terbesar menurut 10-K 2013 (SATU PENELITI, uji ulang dulu). (Sumber: bagian 2.1.)
 5. **Retakan**: penjualan turun dari US$1,60 miliar ke US$1,30 miliar, tenaga penjual susut, strategi bertahan.
 6. **Peringatan April 2023**: "going concern", penjualan aset (termasuk gudang dan kantor Indonesia, 2023).
-7. **Ironi "awet"**: wadah yang tahan lama versus penjualan berulang. **Sajikan sebagai ironi atau salah satu faktor, dengan sumber; bukan sebab tunggal** (catatan reviewer). Belum ada sumber di berkas ini; cari dulu sebelum naskah, atau sajikan hanya sebagai pengamatan tanpa klaim sebab.
+7. **Ironi "awet"**: wadah yang tahan lama versus penjualan berulang. **Sajikan sebagai ironi atau salah satu faktor, dengan sumber; bukan sebab tunggal** (catatan reviewer). Riset tambahan (bagian 3A) **tidak menemukan** analis atau dokumen yang menyatakan keawetan menurunkan pembelian ulang; jangan nyatakan sebagai penyebab. Pilihan aman: kontras citra tanpa klaim sebab, pengamatan konsumen dengan sumber, atau bab tentang faktor yang bersumber.
 8. **September 2024, Chapter 11**: petisi, angka (dengan keterangan "menurut petisi"), penjualan ke kreditur.
 9. **Indonesia pamit**: penutupan 31 Jan 2025, pengumuman pertengahan April, Kemnaker, KSPI, nasib penjual yang belum ada jawabannya.
 10. **Merek hidup, perusahaan lama tidak**: Party Products LLC, delapan pasar inti tanpa Indonesia (SATU PENELITI; cocokkan dengan PR Newswire 27 Nov 2024).
@@ -107,6 +107,57 @@ Aturan naskah:
 - Gaya dan label sama dengan Sritex: ilustrasi dan suara dibuat dengan AI; hindari logo Tupperware dan foto produk resmi, termasuk di thumbnail.
 - Setiap kalimat berfakta punya catatan sumber (`catatan_sumber.md`).
 - Satu putaran pemeriksaan reviewer per naskah, kutipan dicocokkan ke halaman asli.
+
+## 3A. Bahan sejarah untuk bab 2, 3, dan 7 (riset tambahan, 11 Des 2026)
+
+Status semua baris di bagian ini: **SATU PENELITI**, kecuali yang ditandai sebagai hasil pencarian (SEKUNDER / PENCARIAN). Halaman dibuka satu peneliti (model Haiku) dan belum diuji ulang. Kutipan berasal dari ekstraksi halaman; cocokkan kata per kata sebelum tayang.
+
+### Bab 2: asal-usul
+
+- Bahan: PBS menulis Tupper menerima balok polietilena dari DuPont setelah Perang Dunia II (PBS American Experience, profil Tupper). Smithsonian menyebut bahannya "slag" polietilena hitam, limbah penyulingan minyak. **Bila dipakai, tulis dengan atribusi: "menurut Smithsonian, dari limbah penyulingan minyak". Jangan tulis "sisa perang"**: tidak ada sumber yang dibuka yang menyebut limbah industri perang. Judul bab 2 di bagian 3 sudah disesuaikan.
+- Tahun kerja Tupper di DuPont **bertentangan** antar sumber (1937 menurut Smithsonian; entri 1945 di timeline PBS; "setelah perang" di profil PBS). **Hindari tahun.**
+- Tupper Seal **dipatenkan 8 Nov 1949** (PBS timeline; belum dicek ke USPTO). **Tahun peluncuran ke pasar tidak ditemukan; jangan ditulis.**
+- Pesta rumah: PBS menulis Tupper memutuskan menjual "exclusively through home parties", dengan model Stanley Home Products sebagai titik awal (PBS, halaman parties). Upaya showroom dan toko serba ada disebut kurang berhasil, tanpa tanggal dan tanpa sebab.
+- **Tidak ditemukan:** alasan bahwa pembeli "tidak paham cara memakai tutup". **Jangan dipakai.**
+
+### Bab 3: mesin penjualan dan ekspansi
+
+- Dijual ke Rexall, **Juli 1958, US$16 juta** (PBS timeline; dikuatkan FundingUniverse dan Wikipedia).
+- Menjadi perusahaan publik terpisah **31 Mei 1996** (10-K FY2012; dikuatkan FundingUniverse).
+- 10-K FY2012: tenaga penjual independen **2,8 juta**. Ini angka 2012, bukan angka puncak.
+- 1995 (formulir 10-12B/A, diajukan 26 Apr 1996): dijual di lebih dari 100 negara; "1,670 distributors, 44,000 managers and 790,000 dealers". Istilahnya tidak sama dengan "independent sales force"; jangan dibandingkan langsung dengan 2,8 juta.
+- 1954: hampir 9.000 konsultan independen (FundingUniverse).
+- **Jangan tulis "ekspansi internasional pertama":** FundingUniverse menyebut Kanada 1958, PBS timeline menyebut Meksiko dan Guatemala 1963. Konflik belum diselesaikan.
+- **Jangan tulis "puncak penjualan" atau "puncak tenaga penjual":** tidak terverifikasi. Angka yang ada: penjualan bersih 1995 US$1.359,4 juta (tabel 10-12B/A); FundingUniverse menulis "high of $1.37 billion in 1996". Perlu 10-K 1996-1997.
+- "Hadir di enam negara Eropa pada 1965": SEKUNDER / PENCARIAN. Jangan dipakai.
+
+### Bab 7: ironi "wadah awet"
+
+- **Tidak ditemukan satu pun analis, riset, atau dokumen perusahaan yang menyatakan bahwa daya tahan produk atau garansi seumur hidup mengurangi pembelian ulang.** Di bagian risiko 10-K FY2012 yang terbaca, risiko produk yang disebut hanya soal bisfenol A. 10-K FY2022 bagian risiko belum terbaca.
+- Yang ada hanya **komentar pengguna media sosial** yang dikutip Philadelphia Inquirer (18 Sep 2024): produknya begitu awet sehingga mereka tidak merasa perlu menambah stok. Itu opini konsumen, bukan analisis.
+- Kebijakan garansi resmi (tupperware.com, "As of April 2026"): "Limited Lifetime Warranty applies for the lifetime of the product." Klaim garansi diganti dengan kredit voucher untuk pembelian berikutnya, dan penggantian langsung produk saat ini tidak diberikan. Catatan: kebijakan ini berketerangan April 2026, setelah merek pindah ke Party Products, dan menurut bagian 2.1 hanya berlaku di AS dan Kanada; tidak bisa dipakai untuk menggambarkan kebijakan perusahaan lama atau Indonesia. Bahwa voucher mendorong pembelian ulang adalah penalaran kami, bukan isi sumber; jangan dipakai di naskah sebagai fakta.
+- **Implikasi untuk judul dan naskah:** kontras "Wadahnya Awet, Perusahaannya Tidak" aman sebagai permainan kata tentang citra produk. Naskah tidak boleh menyatakan keawetan sebagai penyebab kebangkrutan. Pilihan yang aman: (a) sajikan sebagai kontras citra tanpa klaim sebab, (b) sebut sebagai pengamatan konsumen dengan sumbernya, atau (c) tulis bab 7 tentang faktor yang bersumber (penjualan turun, tenaga penjual menyusut, utang). Keputusan editorial ada pada pemilik channel.
+
+### Celah bagian ini
+
+- Tahun kerja Tupper di DuPont; buku Clarke (2001) belum dibuka.
+- Nomor dan tanggal paten 1949 (USPTO, Google Patents).
+- Ekspansi internasional pertama (sejarah resmi atau 10-K 1990-an).
+- Puncak penjualan dan tenaga penjual (10-K 1996-1997, Item 6).
+- 10-K FY2022 Item 1A; sumber asli GlobalData (Neil Saunders); NPR dan OPB (gagal dibuka).
+
+Sumber yang dibuka:
+- PBS profil Tupper: https://www.pbs.org/wgbh/americanexperience/features/tupperware-tupper/
+- PBS timeline: https://www.pbs.org/wgbh/americanexperience/features/timeline/tupperware
+- PBS parties: https://www.pbs.org/wgbh/americanexperience/features/tupperware-parties
+- Smithsonian: https://www.sil.si.edu/exhibitions/doodles/innov_tupper.htm
+- Lemelson-MIT (dibuka; hanya menyebut Tupper bekerja di Viscoloid, divisi plastik DuPont, tanpa tahun): https://lemelson.mit.edu/resources/earl-tupper
+- FundingUniverse: https://www.fundinguniverse.com/company-histories/tupperware-corporation-history/
+- 10-K FY2012: https://www.sec.gov/Archives/edgar/data/1008654/000100865413000008/tup10k122912.htm
+- 10-12B/A 1996: https://www.sec.gov/Archives/edgar/data/1008654/000094018096000024/0000940180-96-000024.txt
+- Philadelphia Inquirer 18 Sep 2024: https://inquirer.com/business/tupperware-20240918.html
+- Kebijakan garansi (dirujuk sebagai tupperware.com/warranty): https://www.tupperware.com/pages/warranty-policy
+- Gagal dibuka: NPR (timeout tiga kali), OPB (404), halaman The Drum (kosong).
 
 ## 4. Celah yang masih terbuka (perlu pemeriksaan manual atau alat lain)
 
