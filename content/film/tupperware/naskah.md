@@ -104,7 +104,7 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 ## Bab 8. Pengadilan kebangkrutan (±1:05)
 
 8.1 Tujuh belas September dua ribu dua puluh empat, Tupperware mengajukan Chapter 11 ke Pengadilan Kebangkrutan Delaware.
-8.2 Chapter 11 adalah jalur kebangkrutan di Amerika Serikat yang memungkinkan perusahaan menata ulang utangnya.
+8.2 Chapter 11 adalah jalur kebangkrutan di sistem peradilan Amerika Serikat yang memungkinkan perusahaan untuk menata ulang utang-utangnya di bawah pengawasan pengadilan.
 8.3 Menurut petisinya, total utang Tupperware lebih dari satu koma dua miliar dolar.
 8.4 Total asetnya enam ratus tujuh puluh sembilan koma lima juta dolar.
 8.5 Media lain melaporkan angka utang yang berbeda.

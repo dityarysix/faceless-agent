@@ -88,7 +88,7 @@ Semua kutipan berasal dari ekstraksi halaman; cocokkan ke halaman asli sebelum t
 
 ## Bab 8
 - 8.1: §1 TERUJI.
-- 8.2: uscourts.gov: "Chapter 11 of the Bankruptcy Code generally provides for reorganization, usually involving a corporation or partnership." (https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics); diuji 2026-12-11.
+- 8.2: uscourts.gov: "Chapter 11 of the Bankruptcy Code generally provides for reorganization, usually involving a corporation or partnership." (https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics); diuji 2026-12-11. Kalimat naskah (kata pemilik channel 2026-12-11, disesuaikan atas saran reviewer) memparafrasekan "reorganization" sebagai "menata ulang utang-utangnya di bawah pengawasan pengadilan"; rencana reorganisasi diajukan debitur dan dikonfirmasi pengadilan (belum dikutip verbatim dari uscourts.gov; cocokkan dengan halaman asli). Kasus Tupperware berakhir dengan penjualan bisnis (lihat 8.7-8.9), bukan rencana reorganisasi.
 - 8.3, 8.4: §1 (petisi via AP/PBS: lebih dari US$1,2 miliar utang, US$679,5 juta aset) TERUJI.
 - 8.5, 8.6: §1 (catatan angka utang berbeda: US$811,8 juta Manufacturing Dive; US$812 juta CNBC Indonesia; US$818 juta media lain).
 - 8.7, 8.8: §1 (Fortune 30 Okt 2024, mengutip AP; Retail Dive 23 Okt 2024) TERUJI sebagian.
