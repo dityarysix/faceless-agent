@@ -4,7 +4,7 @@
 
 - **Video ID:** hNcfWMeHtkg
 - **Judul:** Kisah Dua Orang Super Kaya: Mansa Musa dan Rockefeller
-- **Status sekarang:** private (dijadwalkan manual oleh pengguna)
+- **Status sekarang:** public (terbit 25 November 2026, menurut daftar konten YouTube Studio)
 - **Jadwal rilis:** Rabu, 25 November 2026, pukul 16.00 WIB
 - **Hashtag (baris pertama deskripsi):** #sejarah #kisahsejarah #mansamusa #rockefeller #literasikeuangan
 - **Versi video:** hari3_full_v9.mp4 (1920x1080, 705,52 detik)
@@ -21,14 +21,29 @@
 
   #sejarah #kisahsejarah #tokoh
 
-## Video mingguan (10–15 menit, setiap Rabu 16.00 WIB)
+## Ritme tayang gabungan (berlaku sejak Desember 2026; disetujui pengguna 2026-12-11)
+
+| Aliran | Hari | Jam (WIB) |
+|---|---|---|
+| Film (video mingguan 10–15 menit) | Sabtu | 17.00 |
+| Shorts YouTube dan Reels Instagram dari klip film (6 klip per film) | Minggu sampai Jumat | 17.00 |
+| Seri Short kalender JMK ("Hari N dari 56"; lihat `content/calendar.md`) | Setiap hari | 06.00 |
+
+Catatan: Sritex memakai 7 klip (11–18 Desember 2026) dengan jadwal peralihan.
+
+## Video mingguan (10–15 menit, setiap Sabtu 17.00 WIB mulai 19 Desember 2026)
+
+Aturan lama (Rabu 16.00 WIB) hanya dipakai untuk film pertama. Film Krismon dan Sritex tayang di luar pola itu. Mulai film Tupperware berlaku Sabtu 17.00 WIB.
 
 | Minggu | Tanggal rilis | Judul | Status |
 |---|---|---|---|
-| 1 | Rabu, 25 November 2026, 16.00 WIB | Kisah Dua Orang Super Kaya: Mansa Musa dan Rockefeller | Dijadwalkan (manual, private → rilis) |
-| 2 | Rabu, 2 Desember 2026, 16.00 WIB | (judul belum ditentukan) | Belum dibuat. Mulai produksi Minggu, 29 November 2026, 10.00 WIB |
+| 1 | Rabu, 25 November 2026, 16.00 WIB | Kisah Dua Orang Super Kaya: Mansa Musa dan Rockefeller | Rilis (jadwal lama) |
+| 2 | Sabtu, 5 Desember 2026 (jam belum dikonfirmasi) | Krisis Moneter 1998: Siapa yang Menang, Siapa yang Kalah? (Film Dokumenter) | Rilis (di luar pola Rabu; sumber: daftar konten YouTube Studio) |
+| 3 | Rabu, 9 Desember 2026, 17.00 WIB | Bagaimana Raksasa Tekstil Sritex Bangkrut? | Rilis (ID gGIIbp3Y1XQ) |
+| 4 | Sabtu, 19 Desember 2026, 17.00 WIB | Tupperware Bangkrut: Wadahnya Awet, Perusahaannya Tidak | Terjadwal di YouTube Studio (ID 4eXyqe7Z_3s) |
+| 5 | Sabtu, 26 Desember 2026, 17.00 WIB | (judul belum ditentukan) | Belum dibuat |
 
-### Daftar kerja: ide video mingguan (belum dipilih)
+### Daftar kerja: ide video mingguan (arsip per 2026-12-11; belum diperbarui)
 
 1. **Krismon 1998 dalam 12 menit: apa yang terjadi pada tabungan dan utang?** Sebagian sumber (kurs, inflasi, BLBI) sudah ada di ledger. Sisi tabungan dan simpanan belum ada baris ledger. Perlu keputusan apakah topik ini boleh dipakai ulang dari film yang dibatalkan.
 2. **Tulip Mania 1637: gelembung yang pecah dan pelajaran untuk investor pemula.** Belum ada baris ledger; perlu riset sumber.
