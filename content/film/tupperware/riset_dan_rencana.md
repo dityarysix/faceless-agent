@@ -39,7 +39,7 @@ Catatan angka:
 | Fakta | Status | Sumber |
 |---|---|---|
 | Masuk Indonesia 1991 (bukan 1992); "33 tahun" adalah kata-kata perusahaan dan media saat penutupan (hitungan kalender 1991-2025 bisa 34 tahun; di naskah kutip "33 tahun" sebagai ucapan perusahaan atau pakai "lebih dari tiga dekade") | TERUJI | detik 25 Agu 2023; Katadata, Kontan |
-| 10-K FY2013: Indonesia disebut "largest business unit", penjualan Indonesia di atas US$200 juta | SATU PENELITI (dibuka sebagai sumber primer, belum diuji Fable) | SEC 10-K FY2013 |
+| 10-K FY2013: Indonesia disebut "largest business unit"; penjualan Fuller Mexico dan Indonesia melampaui US$200 juta (cakupan, gabungan atau masing-masing, belum jelas) | SATU PENELITI (dibuka sebagai sumber primer, belum diuji Fable) | SEC 10-K FY2013 |
 | 2 Des 2015: 74 distributor, 230.000 tenaga penjual, Jawa 50% penjualan; produksi lewat tiga pabrik di Cikarang **milik mitra** ("tidak memiliki pabrik pribadi") | TERUJI | Kontan 2 Des 2015 |
 | 10-K FY2019: penjualan Indonesia turun "from a less active sales force"; investasi program kompensasi baru di Indonesia | TERUJI | SEC 10-K FY2019 |
 | 2023: gudang dan kantor komersial Indonesia dijual; sekitar US$10,4 juta hasil bersih dari penjualan aset properti Indonesia | TERUJI | SEC 8-K (periode 30 Jun 2023); 10-K FY2022 |

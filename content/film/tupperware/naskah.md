@@ -10,10 +10,10 @@ DRAF 2, 2026-12-11 (setelah pemeriksaan reviewer atas draf 1). Belum disetujui p
 1.4 Lalu, di Indonesia, Tupperware menyatakan operasinya berhenti sejak tiga puluh satu Januari dua ribu dua puluh lima.
 1.5 Wadahnya dikenal awet.
 1.6 Perusahaannya tidak.
-1.7 Bagaimana perusahaan yang produknya pernah dijual di lebih dari seratus negara bisa sampai di pengadilan kebangkrutan?
+1.7 Bagaimana perusahaan yang produknya pernah dijual di lebih dari seratus negara bisa sampai mengajukan kebangkrutan di pengadilan?
 1.8 Jawabannya tidak sesederhana satu penyebab.
 1.9 Kisahnya melibatkan pesta di ruang tamu, jaringan penjual yang melemah, utang, dan perubahan zaman.
-1.10 Dan ada satu pertanyaan yang sampai sekarang belum kami temukan jawabannya: bagaimana nasib para penjual di Indonesia?
+1.10 Dan ada satu pertanyaan yang sampai sekarang masih menggantung: bagaimana nasib para penjualnya di Indonesia?
 
 LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 
@@ -53,9 +53,9 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 4.2 Dalam liputan Mojok, Tupperware dikenang lewat arisan.
 4.3 Seorang ibu yang diwawancarai Okezone mengaku membeli Tupperware dengan mencicil.
 4.4 Seorang lagi bangga dengan lemarinya yang berisi produk Tupperware satu warna.
-4.5 Kesaksian seperti ini bukan data penjualan, tetapi menggambarkan tempat Tupperware di rumah banyak orang.
+4.5 Kesaksian seperti ini bukan data penjualan, tetapi menggambarkan bahwa Tupperware memiliki tempat di rumah banyak orang Indonesia.
 4.6 Laporan tahunan tahun dua ribu tiga belas menyebut Indonesia sebagai unit bisnis terbesar perusahaan.
-4.7 Penjualannya di Indonesia disebut melampaui dua ratus juta dolar.
+4.7 Laporan itu juga menyebut penjualan dua unitnya, Fuller Meksiko dan Indonesia, melampaui dua ratus juta dolar.
 4.8 Pada tanggal dua Desember dua ribu lima belas, Kontan mengutip pimpinan Tupperware Indonesia.
 4.9 Perusahaan memiliki tujuh puluh empat distributor dan dua ratus tiga puluh ribu tenaga penjual.
 4.10 Lima puluh persen penjualannya ada di Pulau Jawa.
@@ -96,7 +96,7 @@ LAYAR: Tupperware Bangkrut · Wadahnya Awet, Perusahaannya Tidak
 7.1 Sekarang kita sampai pada ironi yang ada di judul film ini.
 7.2 Tupperware dikenal sebagai wadah yang tahan lama.
 7.3 Philadelphia Inquirer pada September dua ribu dua puluh empat mengutip pengguna media sosial yang mengaku produknya begitu awet, sehingga mereka tidak merasa perlu menambah stok.
-7.4 Itu pengamatan konsumen, bukan hasil analisis.
+7.4 Apakah ini merupakan penyebab kebangkrutan?
 7.5 Kami tidak menemukan analis atau dokumen perusahaan yang menyatakan bahwa keawetan inilah penyebab bangkrutnya Tupperware.
 7.6 Yang tercatat dalam dokumen adalah hal lain: penjualan turun, tenaga penjual di Indonesia yang kurang aktif menurut laporan dua ribu sembilan belas, dan utang lebih dari satu koma dua miliar dolar saat mengajukan kebangkrutan.
 7.7 Jadi kontras antara wadah yang awet dan perusahaan yang tidak, lebih tepat disebut ironi, bukan penjelasan.
