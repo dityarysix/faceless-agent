@@ -41,7 +41,21 @@ Aturan lama (Rabu 16.00 WIB) hanya dipakai untuk film pertama. Film Krismon dan 
 | 2 | Sabtu, 5 Desember 2026 (jam belum dikonfirmasi) | Krisis Moneter 1998: Siapa yang Menang, Siapa yang Kalah? (Film Dokumenter) | Rilis (di luar pola Rabu; sumber: daftar konten YouTube Studio) |
 | 3 | Rabu, 9 Desember 2026, 17.00 WIB | Bagaimana Raksasa Tekstil Sritex Bangkrut? | Rilis (ID gGIIbp3Y1XQ) |
 | 4 | Sabtu, 19 Desember 2026, 17.00 WIB | Tupperware Bangkrut: Wadahnya Awet, Perusahaannya Tidak | Terjadwal di YouTube Studio (ID 4eXyqe7Z_3s) |
-| 5 | Sabtu, 26 Desember 2026, 17.00 WIB | (judul belum ditentukan) | Belum dibuat |
+| 5 | Sabtu, 26 Desember 2026, 17.00 WIB | Semua Giant di Indonesia Tutup, padahal Perusahaannya Masih Ada. Kenapa? | Naskah disetujui |
+| 6 | Sabtu, 2 Januari 2027, 17.00 WIB | Dulu Foto Kita Ada di Rol Kodak. Ke Mana Raksasa Itu? | Naskah disetujui |
+| 7 | Sabtu, 9 Januari 2027, 17.00 WIB | Sariwangi (judul belum ditentukan) | Belum dibuat |
+| 8 | Sabtu, 16 Januari 2027, 17.00 WIB | 7-Eleven Indonesia: Nongkrong Ramai, Kasir Sepi | Belum dibuat |
+| 9 | Sabtu, 23 Januari 2027, 17.00 WIB | Merpati: Maskapai Perintis yang Tak Terbang Lagi | Belum dibuat |
+| 10 | Sabtu, 30 Januari 2027, 17.00 WIB | Nyonya Meneer: Jamu Seabad yang Pailit | Belum dibuat |
+| 11 | Sabtu, 6 Februari 2027, 17.00 WIB | Nokia: Raja HP yang Lupa Berubah | Belum dibuat |
+| 12 | Sabtu, 13 Februari 2027, 17.00 WIB | Jual Sampoerna: Keputusan Terbaik Putera Sampoerna? | Belum dibuat |
+| 13 | Sabtu, 20 Februari 2027, 17.00 WIB | VOC: Perusahaan Terkaya yang Bangkrut | Belum dibuat |
+| 14 | Sabtu, 27 Februari 2027, 17.00 WIB | Gunung Emas Palsu di Kalimantan (Bre-X) | Belum dibuat |
+| 15 | Sabtu, 6 Maret 2027, 17.00 WIB | First Travel: Umrah Murah yang Menipu Puluhan Ribu Jemaah | Belum dibuat |
+| 16 | Sabtu, 13 Maret 2027, 17.00 WIB | BlackBerry: Indonesia Paling Setia, Tetap Ditinggal | Belum dibuat |
+| 17 | Sabtu, 20 Maret 2027, 17.00 WIB | FTX: Bocah Jenius, Triliunan Hilang | Belum dibuat |
+| 18 | Sabtu, 27 Maret 2027, 17.00 WIB | Bata Tutup Pabrik | Belum dibuat |
+| 19 | Sabtu, 3 April 2027, 17.00 WIB | Kenapa Indomie Menguasai Dunia? | Belum dibuat |
 
 ### Daftar kerja: ide video mingguan (arsip per 2026-12-11; belum diperbarui)
 
