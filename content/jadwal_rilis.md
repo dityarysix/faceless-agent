@@ -43,10 +43,10 @@ Aturan lama (Rabu 16.00 WIB) hanya dipakai untuk film pertama. Film Krismon dan 
 | 4 | Sabtu, 19 Desember 2026, 17.00 WIB | Tupperware Bangkrut: Wadahnya Awet, Perusahaannya Tidak | Terjadwal di YouTube Studio (ID 4eXyqe7Z_3s) |
 | 5 | Sabtu, 26 Desember 2026, 17.00 WIB | Semua Giant di Indonesia Tutup, padahal Perusahaannya Masih Ada. Kenapa? | Naskah disetujui |
 | 6 | Sabtu, 2 Januari 2027, 17.00 WIB | Dulu Foto Kita Ada di Rol Kodak. Ke Mana Raksasa Itu? | Naskah disetujui |
-| 7 | Sabtu, 9 Januari 2027, 17.00 WIB | Sariwangi (judul belum ditentukan) | Belum dibuat |
-| 8 | Sabtu, 16 Januari 2027, 17.00 WIB | 7-Eleven Indonesia: Nongkrong Ramai, Kasir Sepi | Belum dibuat |
-| 9 | Sabtu, 23 Januari 2027, 17.00 WIB | Merpati: Maskapai Perintis yang Tak Terbang Lagi | Belum dibuat |
-| 10 | Sabtu, 30 Januari 2027, 17.00 WIB | Nyonya Meneer: Jamu Seabad yang Pailit | Belum dibuat |
+| 7 | Sabtu, 9 Januari 2027, 17.00 WIB | Satu Nama, Dua Cerita: Apa yang Terjadi pada Sariwangi? | Naskah disetujui |
+| 8 | Sabtu, 16 Januari 2027, 17.00 WIB | Sevel Aja: Kenapa Tempat Nongkrong Seramai Itu Bisa Tutup? | Naskah disetujui |
+| 9 | Sabtu, 23 Januari 2027, 17.00 WIB | Kenapa Merpati Tak Pernah Terbang Lagi? | Naskah disetujui |
+| 10 | Sabtu, 30 Januari 2027, 17.00 WIB | Perjalanan Nyonya Meneer: Perusahaannya Pailit, Mereknya Berpindah Tangan | Naskah disetujui |
 | 11 | Sabtu, 6 Februari 2027, 17.00 WIB | Nokia: Raja HP yang Lupa Berubah | Belum dibuat |
 | 12 | Sabtu, 13 Februari 2027, 17.00 WIB | Jual Sampoerna: Keputusan Terbaik Putera Sampoerna? | Belum dibuat |
 | 13 | Sabtu, 20 Februari 2027, 17.00 WIB | VOC: Perusahaan Terkaya yang Bangkrut | Belum dibuat |
